@@ -85,7 +85,7 @@
   <h1>Privacy Policy</h1>
   <p class="meta">
     The Knight and the Hamster, Android package <code>com.knighthamster.game</code><br />
-    Effective Date: September 23, 2026
+    Effective Date: November 17, 2026
   </p>
 
   <p>
@@ -94,10 +94,11 @@
   </p>
 
   <div class="card">
-    <p><strong>In short:</strong> the game has no user accounts, no backend servers of ours, and no tracking analytics.
-    All of your game progress is stored strictly on your own device. The only external party is
-    <strong>Google AdMob</strong>, and it is engaged only at the moment you choose to watch a
-    rewarded video ad yourself.</p>
+    <p><strong>In short:</strong> the game has no user accounts and no game backend servers operated by us —
+    all of your gameplay saves stay strictly on your own device. We integrate two external Google services:
+    <strong>Google AdMob</strong> for strictly opt-in rewarded video ads, and
+    <strong>Google Analytics for Firebase</strong> (gated by Google Consent Mode / UMP in the EEA, the UK, and Switzerland)
+    to understand gameplay progression, balance, and rewarded ad placement metrics.</p>
   </div>
 
   <h2>1. Who Processes Data</h2>
@@ -108,20 +109,22 @@
     <tr><th>Official Website</th><td><a href="https://www.qaymaqgames.com/">https://www.qaymaqgames.com/</a></td></tr>
   </table>
 
-  <h2>2. Data We Collect</h2>
-  <p>None. We do not ask you to register, we build no player profiles, and we transmit
-  no personal gameplay data to servers of our own — the game operates entirely without a server backend.</p>
-  <p>The game saves your progress in the application's local sandbox storage on your device:
-  waves cleared, high score, gold, meat rations, village building levels, unlocked
-  companions, volume, vibration, and language settings, and whether today's daily reward was claimed. These
-  records are never transmitted, are inaccessible to us, and are permanently wiped when you
-  uninstall the app or clear its data in Android settings.</p>
+  <h2>2. Game Saves and Local Data</h2>
+  <p>We do not ask you to create an account, we do not collect your name, email address, or contact list,
+  and we transmit no gameplay saves to game servers of our own — your progression stays on your device.</p>
+  <p>The game stores your progress in the application's private local sandbox storage on your device:
+  waves and dungeon depths cleared, high score, gold, meat rations, dungeon keys, relics, village building levels, unlocked
+  companions, volume, vibration, and language settings, and daily quest or camp chest timers. These
+  local records are permanently wiped when you uninstall the app or clear its data in Android settings.</p>
   <p>Any reminders the game displays (such as meat rations refilled) are scheduled and composed locally on your device. There are no
   server-sent push notifications.</p>
 
-  <h2>3. In-Game Advertising (Google AdMob)</h2>
+  <h2>3. External SDKs: Advertising &amp; Analytics</h2>
+
+  <h3>3.1 In-Game Advertising (Google AdMob)</h3>
   <p>The game contains <strong>opt-in rewarded ads only</strong>: a short video that plays solely when you
-  tap to watch it in order to claim an in-game reward — a revive, a card reroll, or bonus rations.
+  tap to watch it in order to claim an in-game reward — a revive, card reroll, bonus rations, dungeon key,
+  relic slot, camp chest, blessing, or bonus loot.
   No advertising is ever shown to you unprompted or unexpectedly.</p>
   <p>Advertising delivery is handled by <strong>Google AdMob</strong> (Google Ireland Limited / Google LLC).
   As an independent data controller, Google may process:</p>
@@ -138,10 +141,25 @@
   <p>We receive neither your advertising ID nor any personal details about you from Google —
   we receive only aggregated, anonymized statistics regarding impression counts and revenue.</p>
 
-  <h3>Consent and Personalisation (UMP)</h3>
+  <h3>3.2 Gameplay &amp; Funnel Analytics (Google Analytics for Firebase)</h3>
+  <p>To understand game balance, difficulty curves, and rewarded ad placement effectiveness, the game integrates
+  <strong>Google Analytics for Firebase</strong> (alongside standard <strong>Google Play Services</strong> runtime libraries),
+  provided by Google LLC / Google Ireland Limited. Depending on your region and consent choices, Firebase Analytics may process:</p>
+  <ul>
+    <li>pseudonymous app-instance identifiers (Firebase App Instance ID / Installation ID and, where permitted, Android Advertising ID);</li>
+    <li>pseudonymous gameplay events: tutorial completion, standard run and dungeon starts/completions, selected relics, and virtual currency spending;</li>
+    <li>rewarded ad funnel events: when a rewarded offer is displayed, playback starts, and a reward is granted per placement;</li>
+    <li>technical &amp; coarse usage context: Android OS version, hardware model, app version, session engagement duration, and approximate country/region derived from IP.</li>
+  </ul>
+  <p>We do not link analytics events to your real-world identity, and we view only aggregated statistical reports in the Google Firebase and AdMob dashboards.
+  Further information is available in Google's <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a> documentation.</p>
+
+  <h3>3.3 Consent, Google Consent Mode &amp; Personalisation (UMP)</h3>
   <p>If you reside in the European Economic Area (EEA), the United Kingdom, or Switzerland, the
-  game displays Google's consent dialog (User Messaging Platform / UMP) upon first launch and
-  strictly honours your privacy choice. You can modify your preferences at any time: inside the game, navigate to
+  game displays Google's certified consent dialog (User Messaging Platform / UMP) upon first launch and
+  strictly honours <strong>Google Consent Mode</strong> signals for both advertising and analytics storage.
+  In those regions, Google Analytics for Firebase telemetry remains disabled unless and until you grant consent.
+  You can modify your preferences at any time: inside the game, navigate to
   <strong>Settings → Ads &amp; Data</strong>.</p>
   <p>Regardless of your geographic location, you can manage or reset ad personalisation directly via Android:
   <em>Settings → Google → Ads</em>, where you may reset or delete your Advertising ID.
@@ -156,14 +174,14 @@
 
   <h2>5. Android Application Permissions</h2>
   <table>
-    <tr><th><code>INTERNET</code></th><td>Downloading rewarded ad video streams. The game is fully playable offline; only optional rewarded ads require connectivity.</td></tr>
-    <tr><th><code>AD_ID</code></th><td>Accessing the Google Advertising ID for ad mediation. Required by Google Play policy from Android 13 onwards.</td></tr>
+    <tr><th><code>INTERNET</code></th><td>Downloading rewarded ad video streams and transmitting optional Firebase Analytics telemetry. Core gameplay remains playable offline.</td></tr>
+    <tr><th><code>AD_ID</code></th><td>Accessing the Google Advertising ID for ad mediation and analytics attribution. Required by Google Play policy from Android 13 onwards.</td></tr>
     <tr><th><code>POST_NOTIFICATIONS</code></th><td>Delivering a single local notification when meat rations have refilled. Prompted once after the first run; declining does not affect gameplay.</td></tr>
     <tr><th><code>SCHEDULE_EXACT_ALARM</code></th><td>Delivering the local notification at the exact intended minute.</td></tr>
     <tr><th><code>RECEIVE_BOOT_COMPLETED</code></th><td>Restoring the scheduled local reminder after your device restarts.</td></tr>
     <tr><th><code>WAKE_LOCK</code></th><td>Delivering the local reminder when the device is asleep.</td></tr>
     <tr><th><code>VIBRATE</code></th><td>Haptic feedback on hits, parries, and victories. Can be disabled anytime: Settings → Vibration.</td></tr>
-    <tr><th><code>ACCESS_NETWORK_STATE</code></th><td>Verifying network connection before requesting an ad.</td></tr>
+    <tr><th><code>ACCESS_NETWORK_STATE</code></th><td>Verifying network connection before requesting an ad or syncing analytics.</td></tr>
     <tr><th><code>ACCESS_ADSERVICES_AD_ID</code><br /><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br /><code>ACCESS_ADSERVICES_TOPICS</code></th><td>Android Privacy Sandbox interfaces declared by Google Ads SDK to deliver and measure ads without cross-app persistent identifiers.</td></tr>
     <tr><th><code>FOREGROUND_SERVICE</code></th><td>Declared by bundled system libraries. The game runs no background or foreground services of its own.</td></tr>
   </table>
@@ -171,11 +189,11 @@
   camera, or microphone — no such invasive permissions are requested.</p>
 
   <h2>6. Your Rights and Data Deletion (Data Deletion Request)</h2>
-  <p>Because we do not collect or store personal data on any server, all gameplay progression resides strictly on your local device. You can permanently erase all game data at any time by uninstalling the application or clearing its storage in Android settings (<em>Settings → Apps → The Knight and the Hamster → Storage → Clear data</em>).</p>
+  <p>Because we do not operate game servers or user accounts, all gameplay saves reside strictly on your local device. You can permanently erase all local game data at any time by uninstalling the application or clearing its storage in Android settings (<em>Settings → Apps → The Knight and the Hamster → Storage → Clear data</em>).</p>
   <p><strong>Formal Data Deletion Request:</strong><br />
-  If you wish to submit a formal inquiry or request verification regarding associated identifiers (such as GAID), please email our support team at <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a> with the subject line <code>Data Deletion Request</code>. Please include your device Advertising ID if applicable. All requests are acknowledged, processed, and resolved within 30 calendar days.</p>
-  <p>For data collected independently by Google AdMob, requests for access, rectification, or erasure should be directed to Google in accordance with its privacy policy.</p>
-  <p>If you are located in the EEA, the UK, or Switzerland, you are entitled to all statutory rights under the GDPR and UK GDPR, including the right to withdraw consent to personalised advertising at any time (see Section 3).</p>
+  If you wish to submit a formal inquiry or request deletion regarding associated pseudonymous identifiers (such as your Android Advertising ID / GAID or Firebase App Instance ID), please email our support team at <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a> with the subject line <code>Data Deletion Request</code>. Please include your device Advertising ID if applicable. All requests are acknowledged, processed, and resolved within 30 calendar days.</p>
+  <p>For data processed independently by Google AdMob or Google Analytics for Firebase, requests for access, rectification, or erasure may also be managed directly in accordance with Google's privacy policy.</p>
+  <p>If you are located in the EEA, the UK, or Switzerland, you are entitled to all statutory rights under the GDPR and UK GDPR, including the right to withdraw consent to personalised advertising or analytics at any time (see Section 3).</p>
 
   <h2>7. Changes to this Policy</h2>
   <p>If this Privacy Policy is updated, the revised version will be published on this page with an updated effective date at the top. Any material changes will additionally be highlighted in Google Play release notes.</p>
