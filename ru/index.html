@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Qaymaq Games | Инди-студия из Самарканда</title>
-  <meta name="description" content="Qaymaq Games — инди-студия из Самаркандской области, Узбекистан. Играйте в The Knight and the Hamster в Google Play, следите за Doom's Day и попробуйте сломать печать на нашей следующей игре.">
+  <meta name="description" content="Qaymaq Games — инди-студия из Самаркандской области, Узбекистан. Играйте в The Knight and the Hamster в Google Play и следите за Outpost Zero и Modular Arena 2.">
   <meta name="theme-color" content="#f1ede5">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -153,7 +153,7 @@
       </div>
 
       <div class="stack" id="stack">
-        <article class="panel p-kh" style="--i:0" aria-labelledby="kh-title">
+        <article class="panel p-kh" data-game="kh" style="--i:0" aria-labelledby="kh-title">
           <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i><div class="sheet" aria-hidden="true"></div>
           <span class="stamp stamp--on" data-i18n="kh.stamp">Вышла</span>
           <div class="kh-feat" style="background-image:url('/assets/site/kh_feat.webp')" aria-hidden="true"></div>
@@ -184,60 +184,62 @@
           </div>
         </article>
 
-        <article class="panel p-dd" style="--i:1" aria-labelledby="dd-title">
+        <article class="panel p-kh p-oz" data-game="oz" style="--i:1" aria-labelledby="oz-title">
           <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i><div class="sheet" aria-hidden="true"></div>
-          <span class="stamp" data-i18n="dd.stamp">В работе</span>
-          <div class="ink-land" aria-hidden="true"></div>
+          <span class="stamp" data-i18n="oz.stamp">Скоро</span>
+          <div class="kh-feat" style="background-image:url('/assets/outpost-zero/01_battle_lava.png')" aria-hidden="true"></div>
           <div class="panel-in">
-            <div class="cart-wrap"><img class="cart" id="cart" src="/assets/site/dd_cart.webp" alt="Doom's Day game cartridge with pixel-art cover" loading="lazy"></div>
             <div>
-              <h3 id="dd-title" class="pixel-title" data-scramble>Doom's Day</h3>
+              <div class="kh-top">
+                <img class="kh-icon" src="/assets/outpost-zero/icon.png" alt="Outpost Zero app icon" width="64" height="64">
+              </div>
+              <h3 id="oz-title" style="margin-top:16px">Outpost Zero</h3>
               <dl class="meta">
-                <dt data-i18n="m.status">Статус</dt><dd data-i18n="dd.status">В разработке</dd>
-                <dt data-i18n="m.genre">Жанр</dt><dd data-i18n="dd.genre">Пиксельное приключение</dd>
-                <dt data-i18n="m.platform">Платформа</dt><dd data-i18n="dd.platform">ПК и консоли</dd>
-                <dt data-i18n="m.release">Релиз</dt><dd data-i18n="dd.release">Дата будет объявлена</dd>
+                <dt data-i18n="m.status">Статус</dt><dd data-i18n="oz.status">Готовится к Google Play</dd>
+                <dt data-i18n="m.genre">Жанр</dt><dd data-i18n="oz.genre">Тактическое выживание отряда</dd>
+                <dt data-i18n="m.platform">Платформа</dt><dd data-i18n="oz.platform">Android, работает офлайн</dd>
               </dl>
-              <p class="desc" data-i18n="dd.desc">Ретро-приключение в пиксель-арте, где ничего не идёт по плану. Сейчас в активной разработке.</p>
-              <div class="actions"><a class="btn btn--ghost" href="#contact"><span data-i18n="dd.ask">Спросить о Doom's Day</span></a></div>
+              <p class="desc" data-i18n="oz.desc">Расставляйте героев на сетке 5×7, объединяйте бойцов между волнами, выбирайте баффы и держите последний аванпост.</p>
+              <div class="actions">
+                <a class="btn btn--shu" href="/outpost-zero"><span data-i18n="oz.page">Страница игры</span></a>
+                <a class="btn btn--ghost" href="/outpost-zero/privacy-policy"><span data-i18n="oz.privacy">Политика конфиденциальности</span></a>
+              </div>
+            </div>
+            <div class="phones" aria-label="Screenshots">
+              <div class="phone"><img src="/assets/outpost-zero/04_choose_buff.png" alt="Choose tactical wave buffs" loading="lazy"><img class="is-off" alt=""></div>
+              <div class="phone"><img src="/assets/outpost-zero/01_battle_lava.png" alt="Hold the outpost against enemy waves" loading="lazy"><img class="is-off" alt=""></div>
+              <div class="phone"><img src="/assets/outpost-zero/05_adventure_map.png" alt="Advance through the campaign map" loading="lazy"><img class="is-off" alt=""></div>
             </div>
           </div>
         </article>
 
-        <article class="panel p-sec" style="--i:2" id="secret" aria-labelledby="sec-title">
+        <article class="panel p-kh p-ma" data-game="ma" style="--i:2" aria-labelledby="ma-title">
           <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i><div class="sheet" aria-hidden="true"></div>
-          <div class="ink-land" aria-hidden="true" style="opacity:.13"></div>
-          <div class="sec-ink" aria-hidden="true"></div>
-          <canvas class="sec-tease" id="tease" aria-hidden="true"></canvas>
+          <span class="stamp" data-i18n="ma.stamp">Скоро</span>
+          <div class="kh-feat" style="background-image:url('/assets/site/ma2_feat.webp')" aria-hidden="true"></div>
           <div class="panel-in">
             <div>
-              <h3 id="sec-title" class="sr-only" data-i18n="sec.title">Название засекречено</h3>
-              <div class="redact" id="redact" aria-hidden="true"><span class="ghost">KXRTE WOLAN</span><i></i><i></i><i></i></div>
-              <p class="redact-cap" data-i18n="sec.title">Название засекречено</p>
+              <div class="kh-top">
+                <img class="kh-icon" src="/assets/site/ma2_icon.webp" alt="Modular Arena 2 app icon" width="64" height="64">
+              </div>
+              <h3 id="ma-title" style="margin-top:16px">Modular Arena 2</h3>
               <dl class="meta">
-                <dt data-i18n="m.status">Статус</dt><dd id="secStatus" data-i18n="sec.status">Запечатано</dd>
-                <dt data-i18n="m.genre">Жанр</dt><dd id="secGenre" data-i18n="sec.classified">Засекречено</dd>
-                <dt data-i18n="m.platform">Платформа</dt><dd data-i18n="sec.classified">Засекречено</dd>
-                <dt data-i18n="m.release">Релиз</dt><dd id="secRelease" data-i18n="sec.release">Когда треснет печать</dd>
+                <dt data-i18n="m.status">Статус</dt><dd data-i18n="ma.status">Скоро в Google Play</dd>
+                <dt data-i18n="m.genre">Жанр</dt><dd data-i18n="ma.genre">Тактический меха-автобатлер</dd>
+                <dt data-i18n="m.platform">Платформа</dt><dd data-i18n="ma.platform">Android · 7 языков · 13+</dd>
               </dl>
-              <p class="desc" data-i18n="sec.desc">Имя пока не скажем. Но она уже в пути.</p>
+              <p class="desc" data-i18n="ma.desc">Собирайте кибер-самурайских мехов на тактической сетке 7x5, сливайте модули и проходите экспедиции из 15 боёв в стиле туши суми-э.</p>
+              <div class="actions">
+                <a class="btn btn--shu" href="/modular-arena-2"><span data-i18n="ma.page">Страница игры</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                <a class="btn btn--ghost" href="/modular-arena-2/privacy-policy"><span data-i18n="f.privacy">Политика конфиденциальности</span></a>
+              </div>
             </div>
-            <div class="seal-stage">
-              <canvas class="paint" id="paint" aria-hidden="true"></canvas>
-              <div class="big-seal" id="bigSeal" aria-hidden="true"><span class="half l">封</span><span class="half r">封</span></div>
-              <div class="hold" id="hold">
-                <svg viewBox="0 0 46 46" aria-hidden="true"><circle class="track" cx="23" cy="23" r="20" fill="none" stroke-width="3"/><circle class="prog" cx="23" cy="23" r="20" fill="none" stroke-width="3" pathLength="1"/></svg>
-                <div class="unlock-text">
-                  <span data-i18n="sec.hold">Наберите 25 очков в игре с листьями, чтобы сломать печать</span>
-                  <small id="sealProgress">Best: 0 / 25</small>
-                </div>
-                <a class="btn btn--ghost unlock-play" href="#play"><span data-i18n="sec.play">Играть</span></a>
-              </div>
-              <div class="sec-reveal" aria-live="polite">
-                <strong data-i18n="sec.after1">Это мехи.</strong>
-                <span data-i18n="sec.after2">Релиз: 4 квартал 2026, ближе к декабрю. Название пока под печатью.</span>
-                <button class="reseal" id="reseal" type="button" data-i18n="sec.reseal">Запечатать снова</button>
-              </div>
+            <div class="phones" aria-label="Screenshots">
+              <div class="phone"><img src="/assets/site/ma2_en_02.webp" alt="Watch auto battles" loading="lazy"><img class="is-off" alt=""></div>
+              <div class="phone"><img src="/assets/site/ma2_en_01.webp" alt="Build on a 7x5 grid" loading="lazy"><img class="is-off" alt=""></div>
+              <div class="phone"><img src="/assets/site/ma2_en_06.webp" alt="7 samurai mechs" loading="lazy"><img class="is-off" alt=""></div>
+              <button class="trailer-btn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span data-i18n="kh.trailer">Смотреть трейлер</span></button>
+              <button class="trailer-close" type="button" hidden><span class="sr-only" data-i18n="kh.close">Закрыть трейлер</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
             </div>
           </div>
         </article>
@@ -322,6 +324,8 @@
     </a>
     <nav class="foot-links" aria-label="Legal">
       <a href="/knight-hamster">Knight &amp; Hamster</a>
+      <a href="/outpost-zero">Outpost Zero</a>
+      <a href="/modular-arena-2">Modular Arena 2</a>
       <a href="/privacy" data-i18n="f.privacy">Политика конфиденциальности</a>
       <a href="/terms" data-i18n="f.terms">Условия использования</a>
       <a href="/app-ads.txt">app-ads.txt</a>

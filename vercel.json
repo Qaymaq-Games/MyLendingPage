@@ -9,6 +9,8 @@
     { "source": "/knight-hamster/privacy-policy", "destination": "/knight-hamster/privacy-policy.html" },
     { "source": "/outpost-zero", "destination": "/outpost-zero/index.html" },
     { "source": "/outpost-zero/privacy-policy", "destination": "/outpost-zero/privacy-policy.html" },
+    { "source": "/modular-arena-2", "destination": "/modular-arena-2/index.html" },
+    { "source": "/modular-arena-2/privacy-policy", "destination": "/modular-arena-2/privacy-policy.html" },
     { "source": "/privacy", "destination": "/privacy-policy.html" },
     { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
     { "source": "/terms", "destination": "/terms-of-service.html" },

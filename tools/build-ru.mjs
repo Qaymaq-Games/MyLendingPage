@@ -32,7 +32,7 @@ out = out.replace(/(<([a-z0-9]+)\b[^>]*\sdata-i18n-html="([^"]+)"[^>]*>)([\s\S]*
 
 const site = "https://www.qaymaqgames.com";
 const title = "Qaymaq Games | Инди-студия из Самарканда";
-const desc = "Qaymaq Games — инди-студия из Самаркандской области, Узбекистан. Играйте в The Knight and the Hamster в Google Play, следите за Doom's Day и попробуйте сломать печать на нашей следующей игре.";
+const desc = "Qaymaq Games — инди-студия из Самаркандской области, Узбекистан. Играйте в The Knight and the Hamster в Google Play и следите за Outpost Zero и Modular Arena 2.";
 const ogDesc = "Маленькие идеи, большие миры. Инди-игры для смартфонов и ПК из Самаркандской области, Узбекистан.";
 const swap = (re, to) => { if (!re.test(out)) throw new Error("head pattern not found: " + re); out = out.replace(re, to); };
 swap(/<html lang="en">/, '<html lang="ru">');

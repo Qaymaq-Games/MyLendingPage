@@ -26,7 +26,7 @@
     "hero.tagline": ["Small ideas · Big worlds", "Маленькие идеи · Большие миры"],
     "hero.now": ["Now on Google Play: The Knight and the Hamster", "Уже в Google Play: The Knight and the Hamster"],
     "m.status": ["Status", "Статус"],
-    "kh.stamp": ["Out now", "Вышла"], "oz.stamp": ["Coming soon", "Скоро релиз"], "sec.stamp": ["Sealed", "Печать"],
+    "kh.stamp": ["Out now", "Вышла"], "oz.stamp": ["Coming soon", "Скоро"], "ma.stamp": ["Coming soon", "Скоро"],
     "play.longer": ["Want a longer run? Play The Knight and the Hamster", "Хотите забег подольше? Сыграйте в The Knight and the Hamster"],
     "sec.play": ["Play", "Играть"],
     "sec.progress": ["Best: {n} / 25", "Рекорд: {n} / 25"],
@@ -55,6 +55,11 @@
     "oz.desc": ["Deploy heroes on a 5×7 grid, merge fighters between waves, pick combat buffs, and hold the last outpost.", "Расставляйте героев на сетке 5×7, объединяйте бойцов между волнами, выбирайте баффы и держите последний аванпост."],
     "oz.page": ["Game page", "Страница игры"],
     "oz.privacy": ["Privacy Policy", "Политика конфиденциальности"],
+    "ma.status": ["Coming soon on Google Play", "Скоро в Google Play"],
+    "ma.genre": ["Tactical mech auto-battler", "Тактический меха-автобатлер"],
+    "ma.platform": ["Android · 7 languages · 13+", "Android · 7 языков · 13+"],
+    "ma.desc": ["Build cyberpunk-samurai mechs on a 7x5 tactical grid, merge modules and push through 15-battle expeditions in sumi-e ink style.", "Собирайте кибер-самурайских мехов на тактической сетке 7x5, сливайте модули и проходите экспедиции из 15 боёв в стиле туши суми-э."],
+    "ma.page": ["Game page", "Страница игры"],
     "sec.status": ["Sealed", "Запечатано"],
     "sec.title": ["Name classified", "Название засекречено"],
     "sec.classified": ["Classified", "Засекречено"],
@@ -98,7 +103,7 @@
     "f.privacy": ["Privacy Policy", "Политика конфиденциальности"],
     "f.terms": ["Terms of Service", "Условия использования"],
     "f.place": ["Samarkand Region, Uzbekistan", "Самаркандская область, Узбекистан"],
-    "marquee": ["The Knight and the Hamster|Doom's Day|Sealed project|Samarkand", "The Knight and the Hamster|Doom's Day|Проект под печатью|Самарканд"],
+    "marquee": ["The Knight and the Hamster|Outpost Zero|Modular Arena 2|Samarkand", "The Knight and the Hamster|Outpost Zero|Modular Arena 2|Самарканд"],
   };
   const onRuPath = /^\/ru(\/|$)/.test(location.pathname);
   let lang = onRuPath ? "ru" : (store.get("qg-lang") || ((navigator.language || "en").toLowerCase().startsWith("ru") ? "ru" : "en"));
@@ -135,7 +140,7 @@
     $$("[data-i18n-html]").forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
     $$(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
     buildMarquee();
-    if (typeof refreshAllShots === "function") refreshAllShots();
+    if (typeof syncAllShots === "function") syncAllShots(true);
     if (window.__dojoLang) window.__dojoLang();
     if (typeof updateSealProgress === "function" && sealProgress) updateSealProgress();
   }
@@ -334,28 +339,51 @@
     w.addEventListener("pointerleave", () => { cart.style.transform = ""; });
   }
 
-  /* ================= phone screenshots carousel ================= */
-  const KH_SHOTS = {
-    en: ["/assets/site/kh2_en_01.webp", "/assets/site/kh2_en_02.webp", "/assets/site/kh2_en_03.webp", "/assets/site/kh2_en_04.webp", "/assets/site/kh2_en_05.webp", "/assets/site/kh2_en_06.webp", "/assets/site/kh2_en_07.webp", "/assets/site/kh2_en_08.webp"],
-    ru: ["/assets/site/kh2_ru_01.webp", "/assets/site/kh2_ru_02.webp", "/assets/site/kh2_ru_03.webp", "/assets/site/kh2_ru_04.webp", "/assets/site/kh2_ru_05.webp", "/assets/site/kh2_ru_06.webp", "/assets/site/kh2_ru_07.webp", "/assets/site/kh2_ru_08.webp"]
-  };
-  const KH_ALT = { en: ["Epic boss fights", "Pick your power: legendary cards", "Block at the right moment", "Rebuild your village", "Hamsters and hats", "Master six weapons", "New quests every day", "Grow stronger every run"],
-    ru: ["Эпичные битвы с боссами", "Выберите силу: легендарные карты", "Блок в нужный момент", "Отстройте деревню", "Хомяки и шляпы", "Шесть видов оружия", "Новые задания каждый день", "Сильнее с каждым забегом"] };
+  /* ================= phone screenshots carousel & trailers ================= */
   const OZ_LIST = ["/assets/outpost-zero/01_battle_lava.png", "/assets/outpost-zero/02_battle_snow.png", "/assets/outpost-zero/03_battle_wasteland.png", "/assets/outpost-zero/04_choose_buff.png", "/assets/outpost-zero/05_adventure_map.png", "/assets/outpost-zero/06_heroes.png", "/assets/outpost-zero/07_shop.png", "/assets/outpost-zero/08_victory_reward.png"];
-  const OZ_SHOTS = { en: OZ_LIST, ru: OZ_LIST };
-  const OZ_ALT = {
-    en: ["Hold the lava outpost", "Fight across frozen fronts", "Defend the wasteland", "Pick tactical wave buffs", "Campaign adventure map", "Upgrade your squad roster", "Supply shop and chests", "Claim stage rewards"],
-    ru: ["Оборона лавового аванпоста", "Бои на снежном фронте", "Защита пустоши", "Выбор тактических баффов", "Карта кампании", "Прокачка отряда героев", "Магазин припасов и сундуки", "Награды за победу"]
+  const GAME_MEDIA = {
+    kh: {
+      shots: {
+        en: ["/assets/site/kh2_en_01.webp", "/assets/site/kh2_en_02.webp", "/assets/site/kh2_en_03.webp", "/assets/site/kh2_en_04.webp", "/assets/site/kh2_en_05.webp", "/assets/site/kh2_en_06.webp", "/assets/site/kh2_en_07.webp", "/assets/site/kh2_en_08.webp"],
+        ru: ["/assets/site/kh2_ru_01.webp", "/assets/site/kh2_ru_02.webp", "/assets/site/kh2_ru_03.webp", "/assets/site/kh2_ru_04.webp", "/assets/site/kh2_ru_05.webp", "/assets/site/kh2_ru_06.webp", "/assets/site/kh2_ru_07.webp", "/assets/site/kh2_ru_08.webp"]
+      },
+      alts: {
+        en: ["Epic boss fights", "Pick your power: legendary cards", "Block at the right moment", "Rebuild your village", "Hamsters and hats", "Master six weapons", "New quests every day", "Grow stronger every run"],
+        ru: ["Эпичные битвы с боссами", "Выберите силу: легендарные карты", "Блок в нужный момент", "Отстройте деревню", "Хомяки и шляпы", "Шесть видов оружия", "Новые задания каждый день", "Сильнее с каждым забегом"]
+      },
+      trailer: "/assets/knight-hamster/trailer.mp4"
+    },
+    oz: {
+      shots: { en: OZ_LIST, ru: OZ_LIST },
+      alts: {
+        en: ["Hold the lava outpost", "Fight across frozen fronts", "Defend the wasteland", "Pick tactical wave buffs", "Campaign adventure map", "Upgrade your squad roster", "Supply shop and chests", "Claim stage rewards"],
+        ru: ["Оборона лавового аванпоста", "Бои на снежном фронте", "Защита пустоши", "Выбор тактических баффов", "Карта кампании", "Прокачка отряда героев", "Магазин припасов и сундуки", "Награды за победу"]
+      }
+    },
+    ma: {
+      shots: {
+        en: ["/assets/site/ma2_en_01.webp", "/assets/site/ma2_en_02.webp", "/assets/site/ma2_en_03.webp", "/assets/site/ma2_en_04.webp", "/assets/site/ma2_en_05.webp", "/assets/site/ma2_en_06.webp", "/assets/site/ma2_en_07.webp", "/assets/site/ma2_en_08.webp"],
+        ru: ["/assets/site/ma2_ru_01.webp", "/assets/site/ma2_ru_02.webp", "/assets/site/ma2_ru_03.webp", "/assets/site/ma2_ru_04.webp", "/assets/site/ma2_ru_05.webp", "/assets/site/ma2_ru_06.webp", "/assets/site/ma2_ru_07.webp", "/assets/site/ma2_ru_08.webp"]
+      },
+      alts: {
+        en: ["Build on a 7x5 grid", "Watch auto battles", "Tactical synergies", "Counter enemy mechs", "Merge & upgrade", "7 samurai mechs", "15-fight expeditions", "Push to level 12"],
+        ru: ["Сетка меха 7x5", "Автобои на арене", "Тактика и синергия", "Удар и защита", "Слияние и апгрейд", "7 самурайских мехов", "15 боёв в походе", "Прокачка до 12 ур."]
+      },
+      trailer: "/assets/modular-arena-2/trailer.mp4"
+    }
   };
-  const carouselUpdaters = [];
-  function initCarousel(box, shots, alts, shotIdx) {
-    if (!box) return;
-    const phones = Array.from(box.querySelectorAll(".phone"));
-    if (!phones.length) return;
-    let shotBase = 0, phonesOn = false, phonesHover = false, shotTick = 0;
-    function show(instant) {
-      const set = shots[lang === "ru" ? "ru" : "en"], altSet = alts[lang === "ru" ? "ru" : "en"];
-      phones.forEach((ph, k) => {
+  const showcases = [];
+  let activeTrailerStop = null;
+  function syncAllShots(instant) { showcases.forEach(fn => fn(instant)); }
+  $$(".panel[data-game]").forEach(panel => {
+    const media = GAME_MEDIA[panel.dataset.game];
+    const phonesBox = $(".phones", panel), phoneEls = $$(".phone", panel);
+    if (!media || !phoneEls.length) return;
+    let shotBase = 0, phonesOn = false, phonesHover = false, shotTick = 0, trailerVid = null;
+    const shotIdx = [1, 0, 5];
+    function showShots(instant) {
+      const set = media.shots[lang === "ru" ? "ru" : "en"], alts = media.alts[lang === "ru" ? "ru" : "en"];
+      phoneEls.forEach((ph, k) => {
         const idx = shotIdx[k] % set.length;
         if (!instant && k !== shotBase) return;
         setTimeout(() => {
@@ -363,51 +391,50 @@
           if (!a || !b) return;
           const on = a.classList.contains("is-off") ? b : a, off = on === a ? b : a;
           if (on.src === set[idx] && !instant) return;
-          off.src = set[idx]; off.alt = altSet[idx]; on.alt = "";
+          off.src = set[idx]; off.alt = alts[idx]; on.alt = "";
           const swap = () => { off.classList.remove("is-off"); on.classList.add("is-off"); };
           if (off.decode) off.decode().then(swap, swap); else swap();
         }, instant ? 0 : k * 160);
       });
     }
-    carouselUpdaters.push(() => show(true));
-    new IntersectionObserver((e) => { phonesOn = e[0].isIntersecting; }, { threshold: .2 }).observe(box);
-    box.addEventListener("pointerenter", () => { phonesHover = true; });
-    box.addEventListener("pointerleave", () => { phonesHover = !!box.classList.contains("is-playing"); });
+    showcases.push(showShots);
+    new IntersectionObserver((e) => { phonesOn = e[0].isIntersecting; }, { threshold: .2 }).observe(phonesBox);
+    phonesBox.addEventListener("pointerenter", () => { phonesHover = true; });
+    phonesBox.addEventListener("pointerleave", () => { phonesHover = phonesBox.classList.contains("is-playing"); });
     if (!reduce) setInterval(() => {
       if (!phonesOn || phonesHover || document.hidden) return;
       const k = [1, 0, 2][shotTick % 3]; shotTick++;
-      let next = (Math.max(...shotIdx) + 1) % shots.en.length; while (shotIdx.includes(next)) next = (next + 1) % shots.en.length;
-      shotIdx[k] = next; shotBase = k; show(false);
+      let next = (Math.max(...shotIdx) + 1) % media.shots.en.length; while (shotIdx.includes(next)) next = (next + 1) % media.shots.en.length;
+      shotIdx[k] = next; shotBase = k; showShots(false);
     }, 2400);
-  }
-  function refreshAllShots() { carouselUpdaters.forEach(fn => fn()); }
-  initCarousel($(".p-kh:not(.p-oz) .phones"), KH_SHOTS, KH_ALT, [1, 0, 2]);
-  initCarousel($(".p-oz .phones"), OZ_SHOTS, OZ_ALT, [3, 0, 4]);
 
-  /* ================= trailer in the centre phone ================= */
-  const phonesBox = $(".phones"), trailerBtn = $("#trailerBtn"), trailerClose = $("#trailerClose");
-  let trailerVid = null;
-  function stopTrailer() {
-    if (!trailerVid) return;
-    trailerVid.pause(); trailerVid.remove(); trailerVid = null;
-    phonesBox.classList.remove("is-playing"); trailerClose.hidden = true; trailerBtn.focus({ preventScroll: true });
-  }
-  if (trailerBtn) {
-    trailerBtn.addEventListener("click", () => {
-      if (trailerVid) return;
-      const ph = phonesBox.querySelectorAll(".phone")[1];
-      trailerVid = document.createElement("video");
-      trailerVid.className = "phone-video"; trailerVid.src = "/assets/knight-hamster/trailer.mp4"; trailerVid.playsInline = true; trailerVid.setAttribute("playsinline", "");
-      trailerVid.addEventListener("ended", stopTrailer);
-      trailerVid.addEventListener("click", () => { trailerVid.paused ? trailerVid.play() : trailerVid.pause(); });
-      ph.appendChild(trailerVid);
-      phonesBox.classList.add("is-playing"); trailerClose.hidden = false;
-      const pr = trailerVid.play(); if (pr && pr.catch) pr.catch(() => { trailerVid && (trailerVid.muted = true, trailerVid.play()); });
-    });
-    trailerClose.addEventListener("click", stopTrailer);
-    addEventListener("keydown", (e) => { if (e.key === "Escape") stopTrailer(); });
-    new IntersectionObserver((e) => { if (!e[0].isIntersecting) stopTrailer(); }, { threshold: .1 }).observe(phonesBox);
-  }
+    const trailerBtn = $(".trailer-btn", panel), trailerClose = $(".trailer-close", panel);
+    function stopTrailer(focusBack = true) {
+      if (!trailerVid) return;
+      trailerVid.pause(); trailerVid.remove(); trailerVid = null;
+      phonesBox.classList.remove("is-playing"); trailerClose.hidden = true; phonesHover = false;
+      if (activeTrailerStop === stopTrailer) activeTrailerStop = null;
+      if (focusBack) trailerBtn.focus({ preventScroll: true });
+    }
+    if (trailerBtn && trailerClose && media.trailer) {
+      trailerBtn.addEventListener("click", () => {
+        if (trailerVid) return;
+        if (activeTrailerStop) activeTrailerStop(false);
+        activeTrailerStop = stopTrailer;
+        const ph = phoneEls[1];
+        trailerVid = document.createElement("video");
+        trailerVid.className = "phone-video"; trailerVid.src = media.trailer; trailerVid.playsInline = true; trailerVid.setAttribute("playsinline", "");
+        trailerVid.addEventListener("ended", () => stopTrailer(true));
+        trailerVid.addEventListener("click", () => { trailerVid.paused ? trailerVid.play() : trailerVid.pause(); });
+        ph.appendChild(trailerVid);
+        phonesBox.classList.add("is-playing"); trailerClose.hidden = false; phonesHover = true;
+        const pr = trailerVid.play(); if (pr && pr.catch) pr.catch(() => { trailerVid && (trailerVid.muted = true, trailerVid.play()); });
+      });
+      trailerClose.addEventListener("click", () => stopTrailer(true));
+      addEventListener("keydown", (e) => { if (e.key === "Escape") stopTrailer(true); });
+      new IntersectionObserver((e) => { if (!e[0].isIntersecting) stopTrailer(false); }, { threshold: .1 }).observe(phonesBox);
+    }
+  });
 
   /* ================= reveal observers ================= */
   const io = new IntersectionObserver((ents) => {
@@ -492,13 +519,15 @@
   const sec = $("#secret"), prog = $("#hold .prog"), bigSeal = $("#bigSeal"), paint = $("#paint"), sealProgress = $("#sealProgress");
   const sealState = () => store.get("qg-seal") || "";
   function updateSealProgress(live) {
+    if (!prog || !sealProgress) return;
     const best = Math.max(+(store.get("qg-best") || 0), live || 0);
     prog.style.strokeDashoffset = String(1 - Math.min(best / UNLOCK, 1));
     sealProgress.textContent = t("sec.progress").replace("{n}", Math.min(best, UNLOCK));
   }
   function setSecMeta(open) {
+    if (!sec) return;
     [["secStatus", "sec.status", "sec.open.status"], ["secGenre", "sec.classified", "sec.open.genre"], ["secRelease", "sec.release", "sec.open.release"]].forEach(([id, shut, opened]) => {
-      const el = document.getElementById(id); el.dataset.i18n = open ? opened : shut; el.textContent = t(el.dataset.i18n);
+      const el = document.getElementById(id); if (!el) return; el.dataset.i18n = open ? opened : shut; el.textContent = t(el.dataset.i18n);
     });
   }
   // hidden blueprint under the ink: the flashlight shows machine drawings, not paint
@@ -525,11 +554,13 @@
   }
   const tease = $("#tease");
   function paintTease() {
+    if (!tease) return;
     const b = tease.getBoundingClientRect(); if (!b.width) return; const dpr = Math.min(devicePixelRatio || 1, 2);
     tease.width = b.width * dpr; tease.height = b.height * dpr; const c = tease.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0);
     drawBlueprint(c, b.width, b.height, 77, .9);
   }
   function breakSeal(animate) {
+    if (!sec || !paint) return;
     sec.classList.add("is-broken"); store.set("qg-seal", "broken"); setSecMeta(true);
     const b = paint.getBoundingClientRect(); const dpr = Math.min(devicePixelRatio || 1, 2);
     paint.width = b.width * dpr; paint.height = b.height * dpr; const c = paint.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -555,7 +586,7 @@
     if (sealState() === "broken" || sealState() === "earned") return false;
     store.set("qg-seal", "earned"); return true;
   }
-  new IntersectionObserver((en) => {
+  if (sec) new IntersectionObserver((en) => {
     if (!en[0].isIntersecting || sealState() !== "earned") return;
     bigSeal.classList.add("is-cracking");
     setTimeout(() => { bigSeal.classList.remove("is-cracking"); breakSeal(true); }, reduce ? 0 : 650);
@@ -570,7 +601,8 @@
       setTimeout(() => { ghost.textContent = word(4 + ((Math.random() * 3) | 0)) + " " + word(4 + ((Math.random() * 3) | 0)); ghost.classList.remove("fade"); }, 900);
     }, 3200);
   }
-  $("#reseal").addEventListener("click", () => { sec.classList.remove("is-broken"); store.set("qg-seal", "sealed-again"); setSecMeta(false); const c = paint.getContext("2d"); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, paint.width, paint.height); updateSealProgress(); });
+  const resealBtn = $("#reseal");
+  if (resealBtn) resealBtn.addEventListener("click", () => { sec.classList.remove("is-broken"); store.set("qg-seal", "sealed-again"); setSecMeta(false); const c = paint.getContext("2d"); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, paint.width, paint.height); updateSealProgress(); });
 
   /* ================= mini-game: leaf cutter ================= */
   (function dojoGame() {

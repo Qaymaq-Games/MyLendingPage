@@ -153,7 +153,7 @@ One under seal.</span></h2>
       </div>
 
       <div class="stack" id="stack">
-        <article class="panel p-kh" style="--i:0" aria-labelledby="kh-title">
+        <article class="panel p-kh" data-game="kh" style="--i:0" aria-labelledby="kh-title">
           <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i><div class="sheet" aria-hidden="true"></div>
           <span class="stamp stamp--on" data-i18n="kh.stamp">Out now</span>
           <div class="kh-feat" style="background-image:url('/assets/site/kh_feat.webp')" aria-hidden="true"></div>
@@ -184,7 +184,7 @@ One under seal.</span></h2>
           </div>
         </article>
 
-        <article class="panel p-kh p-oz" style="--i:1" aria-labelledby="oz-title">
+        <article class="panel p-kh p-oz" data-game="oz" style="--i:1" aria-labelledby="oz-title">
           <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i><div class="sheet" aria-hidden="true"></div>
           <span class="stamp" data-i18n="oz.stamp">Coming soon</span>
           <div class="kh-feat" style="background-image:url('/assets/outpost-zero/01_battle_lava.png')" aria-hidden="true"></div>
@@ -213,40 +213,33 @@ One under seal.</span></h2>
           </div>
         </article>
 
-        <article class="panel p-sec" style="--i:2" id="secret" aria-labelledby="sec-title">
+        <article class="panel p-kh p-ma" data-game="ma" style="--i:2" aria-labelledby="ma-title">
           <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i><div class="sheet" aria-hidden="true"></div>
-          <div class="ink-land" aria-hidden="true" style="opacity:.13"></div>
-          <div class="sec-ink" aria-hidden="true"></div>
-          <canvas class="sec-tease" id="tease" aria-hidden="true"></canvas>
+          <span class="stamp" data-i18n="ma.stamp">Coming soon</span>
+          <div class="kh-feat" style="background-image:url('/assets/site/ma2_feat.webp')" aria-hidden="true"></div>
           <div class="panel-in">
             <div>
-              <h3 id="sec-title" class="sr-only" data-i18n="sec.title">Name classified</h3>
-              <div class="redact" id="redact" aria-hidden="true"><span class="ghost">KXRTE WOLAN</span><i></i><i></i><i></i></div>
-              <p class="redact-cap" data-i18n="sec.title">Name classified</p>
+              <div class="kh-top">
+                <img class="kh-icon" src="/assets/site/ma2_icon.webp" alt="Modular Arena 2 app icon" width="64" height="64">
+              </div>
+              <h3 id="ma-title" style="margin-top:16px">Modular Arena 2</h3>
               <dl class="meta">
-                <dt data-i18n="m.status">Status</dt><dd id="secStatus" data-i18n="sec.status">Sealed</dd>
-                <dt data-i18n="m.genre">Genre</dt><dd id="secGenre" data-i18n="sec.classified">Classified</dd>
-                <dt data-i18n="m.platform">Platform</dt><dd data-i18n="sec.classified">Classified</dd>
-                <dt data-i18n="m.release">Release</dt><dd id="secRelease" data-i18n="sec.release">When the seal breaks</dd>
+                <dt data-i18n="m.status">Status</dt><dd data-i18n="ma.status">Coming soon on Google Play</dd>
+                <dt data-i18n="m.genre">Genre</dt><dd data-i18n="ma.genre">Tactical mech auto-battler</dd>
+                <dt data-i18n="m.platform">Platform</dt><dd data-i18n="ma.platform">Android · 7 languages · 13+</dd>
               </dl>
-              <p class="desc" data-i18n="sec.desc">We can't say its name yet. We can say it's coming.</p>
+              <p class="desc" data-i18n="ma.desc">Build cyberpunk-samurai mechs on a 7x5 tactical grid, merge modules and push through 15-battle expeditions in sumi-e ink style.</p>
+              <div class="actions">
+                <a class="btn btn--shu" href="/modular-arena-2"><span data-i18n="ma.page">Game page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                <a class="btn btn--ghost" href="/modular-arena-2/privacy-policy"><span data-i18n="f.privacy">Privacy Policy</span></a>
+              </div>
             </div>
-            <div class="seal-stage">
-              <canvas class="paint" id="paint" aria-hidden="true"></canvas>
-              <div class="big-seal" id="bigSeal" aria-hidden="true"><span class="half l">封</span><span class="half r">封</span></div>
-              <div class="hold" id="hold">
-                <svg viewBox="0 0 46 46" aria-hidden="true"><circle class="track" cx="23" cy="23" r="20" fill="none" stroke-width="3"/><circle class="prog" cx="23" cy="23" r="20" fill="none" stroke-width="3" pathLength="1"/></svg>
-                <div class="unlock-text">
-                  <span data-i18n="sec.hold">Score 25 in the leaf game to break the seal</span>
-                  <small id="sealProgress">Best: 0 / 25</small>
-                </div>
-                <a class="btn btn--ghost unlock-play" href="#play"><span data-i18n="sec.play">Play</span></a>
-              </div>
-              <div class="sec-reveal" aria-live="polite">
-                <strong data-i18n="sec.after1">It's mechs.</strong>
-                <span data-i18n="sec.after2">Release: Q4 2026, closer to December. The name stays sealed for now.</span>
-                <button class="reseal" id="reseal" type="button" data-i18n="sec.reseal">Seal it again</button>
-              </div>
+            <div class="phones" aria-label="Screenshots">
+              <div class="phone"><img src="/assets/site/ma2_en_02.webp" alt="Watch auto battles" loading="lazy"><img class="is-off" alt=""></div>
+              <div class="phone"><img src="/assets/site/ma2_en_01.webp" alt="Build on a 7x5 grid" loading="lazy"><img class="is-off" alt=""></div>
+              <div class="phone"><img src="/assets/site/ma2_en_06.webp" alt="7 samurai mechs" loading="lazy"><img class="is-off" alt=""></div>
+              <button class="trailer-btn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span data-i18n="kh.trailer">Watch the trailer</span></button>
+              <button class="trailer-close" type="button" hidden><span class="sr-only" data-i18n="kh.close">Close the trailer</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
             </div>
           </div>
         </article>
@@ -332,6 +325,7 @@ One under seal.</span></h2>
     <nav class="foot-links" aria-label="Legal">
       <a href="/knight-hamster">Knight &amp; Hamster</a>
       <a href="/outpost-zero">Outpost Zero</a>
+      <a href="/modular-arena-2">Modular Arena 2</a>
       <a href="/privacy" data-i18n="f.privacy">Privacy Policy</a>
       <a href="/terms" data-i18n="f.terms">Terms of Service</a>
       <a href="/app-ads.txt">app-ads.txt</a>
