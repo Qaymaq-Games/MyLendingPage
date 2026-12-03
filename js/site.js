@@ -24,22 +24,15 @@
     "hero.cta": ["See the games", "Смотреть игры"],
     "hero.tag": ["<span>Small</span><span>Ideas</span><span>Big</span><span>Worlds</span>", "<span>Маленькие</span><span>Идеи</span><span>Большие</span><span>Миры</span>"],
     "hero.tagline": ["Small ideas · Big worlds", "Маленькие идеи · Большие миры"],
-    "hero.now": ["Now on Google Play: The Knight and the Hamster", "Уже в Google Play: The Knight and the Hamster"],
+    "hero.now": ["All three games now on Google Play", "Все три игры уже в Google Play"],
     "m.status": ["Status", "Статус"],
-    "kh.stamp": ["Out now", "Вышла"], "oz.stamp": ["Coming soon", "Скоро"], "ma.stamp": ["Coming soon", "Скоро"],
+    "kh.stamp": ["Out now", "Вышла"], "oz.stamp": ["Out now", "Вышла"], "ma.stamp": ["Out now", "Вышла"],
     "play.longer": ["Want a longer run? Play The Knight and the Hamster", "Хотите забег подольше? Сыграйте в The Knight and the Hamster"],
-    "sec.play": ["Play", "Играть"],
-    "sec.progress": ["Best: {n} / 25", "Рекорд: {n} / 25"],
-    "sec.open.status": ["Seal broken", "Печать сломана"],
-    "sec.open.genre": ["Mechs", "Мехи"],
-    "sec.open.release": ["Q4 2026, closer to December", "4 квартал 2026, ближе к декабрю"],
-    "sec.cracked": ["The seal cracked!", "Печать треснула!"],
-    "sec.seeinside": ["The seal is broken. See what is inside", "Печать сломана. Посмотрите, что внутри"],
     "kh.trailer": ["Watch the trailer", "Смотреть трейлер"],
     "kh.close": ["Close the trailer", "Закрыть трейлер"],
     "gate.skip": ["Skip intro", "Пропустить"],
-    "games.title": ["Three games.\nOne under seal.", "Три игры.\nОдна под печатью."],
-    "games.lead": ["One is out now, one is being forged, one is still under seal. The leaf game below holds the key.", "Одна уже вышла, вторая куётся, третья пока под печатью. Ключ от неё в игре с листьями ниже."],
+    "games.title": ["Three games.\nOut now.", "Три игры.\nУже в Google Play."],
+    "games.lead": ["All three titles are playable offline on Android — pick a scroll, watch a trailer, or try our leaf game below.", "Каждая игра ниже доступна офлайн на Android — выберите свиток, посмотрите трейлер или сыграйте в игру с листьями."],
     "m.genre": ["Genre", "Жанр"],
     "m.platform": ["Platform", "Платформа"],
     "m.release": ["Release", "Релиз"],
@@ -48,27 +41,23 @@
     "kh.platform": ["Android · fully offline · no forced ads", "Android · полностью офлайн · без навязчивой рекламы"],
     "kh.desc": ["Tactical card combat, a faithful hamster companion and a village you rebuild between runs. Every fifth wave brings a new boss.", "Тактические бои картами, верный хомяк-напарник и деревня, которую вы отстраиваете между забегами. На каждой пятой волне новый босс."],
     "kh.play": ["Get it on Google Play", "Скачать в Google Play"],
+    "kh.demo": ["Play demo", "Играть в демо"],
     "kh.page": ["Game page", "Страница игры"],
-    "oz.status": ["Preparing for Google Play", "Готовится к Google Play"],
+    "kh.privacy": ["Privacy Policy", "Политика конфиденциальности"],
+    "oz.status": ["Out now on Google Play", "Уже в Google Play"],
     "oz.genre": ["Tactical squad survival", "Тактическое выживание отряда"],
     "oz.platform": ["Android, plays offline", "Android, работает офлайн"],
     "oz.desc": ["Deploy heroes on a 5×7 grid, merge fighters between waves, pick combat buffs, and hold the last outpost.", "Расставляйте героев на сетке 5×7, объединяйте бойцов между волнами, выбирайте баффы и держите последний аванпост."],
+    "oz.play": ["Get it on Google Play", "Скачать в Google Play"],
+    "oz.demo": ["Play demo", "Играть в демо"],
     "oz.page": ["Game page", "Страница игры"],
     "oz.privacy": ["Privacy Policy", "Политика конфиденциальности"],
-    "ma.status": ["Coming soon on Google Play", "Скоро в Google Play"],
+    "ma.status": ["Out now on Google Play", "Уже в Google Play"],
     "ma.genre": ["Tactical mech auto-battler", "Тактический меха-автобатлер"],
     "ma.platform": ["Android · 7 languages · 13+", "Android · 7 языков · 13+"],
     "ma.desc": ["Build cyberpunk-samurai mechs on a 7x5 tactical grid, merge modules and push through 15-battle expeditions in sumi-e ink style.", "Собирайте кибер-самурайских мехов на тактической сетке 7x5, сливайте модули и проходите экспедиции из 15 боёв в стиле туши суми-э."],
+    "ma.play": ["Get it on Google Play", "Скачать в Google Play"],
     "ma.page": ["Game page", "Страница игры"],
-    "sec.status": ["Sealed", "Запечатано"],
-    "sec.title": ["Name classified", "Название засекречено"],
-    "sec.classified": ["Classified", "Засекречено"],
-    "sec.release": ["When the seal breaks", "Когда треснет печать"],
-    "sec.desc": ["We can't say its name yet. We can say it's coming.", "Имя пока не скажем. Но она уже в пути."],
-    "sec.hold": ["Score 25 in the leaf game to break the seal", "Наберите 25 очков в игре с листьями, чтобы сломать печать"],
-    "sec.after1": ["It's mechs.", "Это мехи."],
-    "sec.after2": ["Release: Q4 2026, closer to December. The name stays sealed for now.", "Релиз: 4 квартал 2026, ближе к декабрю. Название пока под печатью."],
-    "sec.reseal": ["Seal it again", "Запечатать снова"],
     "play.title": ["Slash the falling leaves", "Рубите падающие листья"],
     "play.desc": ["The cat guards the pass. Swipe across red leaves to cut them. Three leaves on the ground and the round is over. Cut a drop of ink and it ends at once.", "Кот охраняет перевал. Проведите по красным листьям, чтобы разрубить их. Три листа на земле, и раунд окончен. Разрубите каплю туши, и он закончится сразу."],
     "play.score": ["Score", "Счёт"],
@@ -139,10 +128,11 @@
     });
     $$("[data-i18n-html]").forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
     $$(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    $$("a[data-oz-play]").forEach(a => a.setAttribute("href", "/outpost-zero/play?lang=" + lang));
+    $$("a[data-kh-play]").forEach(a => a.setAttribute("href", "/knight-hamster/play?lang=" + lang));
     buildMarquee();
     if (typeof syncAllShots === "function") syncAllShots(true);
     if (window.__dojoLang) window.__dojoLang();
-    if (typeof updateSealProgress === "function" && sealProgress) updateSealProgress();
   }
   $$(".lang button").forEach(b => b.addEventListener("click", () => {
     if (b.dataset.lang === lang) return;
@@ -358,7 +348,8 @@
       alts: {
         en: ["Hold the lava outpost", "Fight across frozen fronts", "Defend the wasteland", "Pick tactical wave buffs", "Campaign adventure map", "Upgrade your squad roster", "Supply shop and chests", "Claim stage rewards"],
         ru: ["Оборона лавового аванпоста", "Бои на снежном фронте", "Защита пустоши", "Выбор тактических баффов", "Карта кампании", "Прокачка отряда героев", "Магазин припасов и сундуки", "Награды за победу"]
-      }
+      },
+      trailer: "/assets/outpost-zero/trailer.mp4"
     },
     ma: {
       shots: {
@@ -380,19 +371,21 @@
     const phonesBox = $(".phones", panel), phoneEls = $$(".phone", panel);
     if (!media || !phoneEls.length) return;
     let shotBase = 0, phonesOn = false, phonesHover = false, shotTick = 0, trailerVid = null;
-    const shotIdx = [1, 0, 5];
+    const shotIdx = [1, 0, 5], phoneSeq = [0, 0, 0];
     function showShots(instant) {
       const set = media.shots[lang === "ru" ? "ru" : "en"], alts = media.alts[lang === "ru" ? "ru" : "en"];
       phoneEls.forEach((ph, k) => {
         const idx = shotIdx[k] % set.length;
         if (!instant && k !== shotBase) return;
+        const seq = ++phoneSeq[k];
         setTimeout(() => {
+          if (seq !== phoneSeq[k]) return;
           const [a, b] = ph.querySelectorAll("img");
           if (!a || !b) return;
           const on = a.classList.contains("is-off") ? b : a, off = on === a ? b : a;
-          if (on.src === set[idx] && !instant) return;
+          if (on.getAttribute("src") === set[idx] && on.alt === alts[idx]) return;
           off.src = set[idx]; off.alt = alts[idx]; on.alt = "";
-          const swap = () => { off.classList.remove("is-off"); on.classList.add("is-off"); };
+          const swap = () => { if (seq !== phoneSeq[k]) return; off.classList.remove("is-off"); on.classList.add("is-off"); };
           if (off.decode) off.decode().then(swap, swap); else swap();
         }, instant ? 0 : k * 160);
       });
@@ -461,8 +454,6 @@
       if (p < 1) requestAnimationFrame(step); else { el.textContent = to; el.style.minHeight = ""; pixelBusy = false; }
     })(start);
   }
-  const ddTitle = $("#dd-title"), ddPanel = $(".p-dd"); let ddLast = 0;
-  if (ddTitle && fine) ddTitle.addEventListener("pointerenter", () => { const now = performance.now(); if (now - ddLast > 6000) { ddLast = now; scramblePixel(ddTitle, "Doom's Day"); } });
 
   /* ================= studio trail ================= */
   const trail = $("#trail"), tip = $("#trailTip"), pathWrap = $(".path-wrap"), steps = $$(".step");
@@ -513,96 +504,6 @@
     const fallback = () => { const a = b.previousElementSibling; const r = document.createRange(); r.selectNodeContents(a); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
     try { navigator.clipboard.writeText(b.dataset.copy).then(done, fallback); } catch (e) { fallback(); }
   }));
-
-  /* ================= sealed project: the seal breaks at 25 points in the leaf game ================= */
-  const UNLOCK = 25;
-  const sec = $("#secret"), prog = $("#hold .prog"), bigSeal = $("#bigSeal"), paint = $("#paint"), sealProgress = $("#sealProgress");
-  const sealState = () => store.get("qg-seal") || "";
-  function updateSealProgress(live) {
-    if (!prog || !sealProgress) return;
-    const best = Math.max(+(store.get("qg-best") || 0), live || 0);
-    prog.style.strokeDashoffset = String(1 - Math.min(best / UNLOCK, 1));
-    sealProgress.textContent = t("sec.progress").replace("{n}", Math.min(best, UNLOCK));
-  }
-  function setSecMeta(open) {
-    if (!sec) return;
-    [["secStatus", "sec.status", "sec.open.status"], ["secGenre", "sec.classified", "sec.open.genre"], ["secRelease", "sec.release", "sec.open.release"]].forEach(([id, shut, opened]) => {
-      const el = document.getElementById(id); if (!el) return; el.dataset.i18n = open ? opened : shut; el.textContent = t(el.dataset.i18n);
-    });
-  }
-  // hidden blueprint under the ink: the flashlight shows machine drawings, not paint
-  function drawBlueprint(c, w, h, seed, alpha) {
-    const r = rng(seed); c.save(); c.globalAlpha = alpha; c.strokeStyle = "#18c4d6"; c.fillStyle = "#18c4d6"; c.lineWidth = 1;
-    c.globalAlpha = alpha * .35; c.beginPath();
-    for (let x = 0; x < w; x += 26) { c.moveTo(x + .5, 0); c.lineTo(x + .5, h); }
-    for (let y = 0; y < h; y += 26) { c.moveTo(0, y + .5); c.lineTo(w, y + .5); }
-    c.stroke(); c.globalAlpha = alpha;
-    const gear = (x, y, R, teeth) => { c.beginPath(); for (let i = 0; i <= teeth * 2; i++) { const a = i / (teeth * 2) * Math.PI * 2, rr = i % 2 ? R : R * .82; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } c.closePath(); c.stroke(); c.beginPath(); c.arc(x, y, R * .32, 0, 6.28); c.stroke(); };
-    const joint = (x, y, R) => { c.beginPath(); c.arc(x, y, R, 0, 6.28); c.stroke(); c.beginPath(); c.moveTo(x - R * 1.5, y); c.lineTo(x + R * 1.5, y); c.moveTo(x, y - R * 1.5); c.lineTo(x, y + R * 1.5); c.stroke(); };
-    const plate = (x, y, pw, ph) => { const k = Math.min(pw, ph) * .22; c.beginPath(); c.moveTo(x + k, y); c.lineTo(x + pw - k, y); c.lineTo(x + pw, y + k); c.lineTo(x + pw, y + ph - k); c.lineTo(x + pw - k, y + ph); c.lineTo(x + k, y + ph); c.lineTo(x, y + ph - k); c.lineTo(x, y + k); c.closePath(); c.stroke();
-      [[x + k, y + k * .7], [x + pw - k, y + k * .7], [x + k, y + ph - k * .7], [x + pw - k, y + ph - k * .7]].forEach(([bx, by]) => { c.beginPath(); c.arc(bx, by, 2.4, 0, 6.28); c.fill(); }); };
-    const dim = (x1, y1, x2) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y1); c.moveTo(x1, y1 - 6); c.lineTo(x1, y1 + 6); c.moveTo(x2, y1 - 6); c.lineTo(x2, y1 + 6); c.stroke(); };
-    const n = Math.max(6, Math.round(w * h / 26000));
-    for (let i = 0; i < n; i++) {
-      const x = r() * w, y = r() * h, s = 18 + r() * 46, k = r();
-      if (k < .3) gear(x, y, s, 8 + ((r() * 6) | 0)); else if (k < .55) joint(x, y, s * .5); else if (k < .85) plate(x - s, y - s * .6, s * 2, s * 1.2); else dim(x, y, x + s * 2.4);
-    }
-    // a leg linkage, the clearest mech hint
-    const lx = w * (.3 + r() * .4), ly = h * .25, L1 = h * .22, L2 = h * .24;
-    c.lineWidth = 2; joint(lx, ly, 10); c.beginPath(); c.moveTo(lx, ly); c.lineTo(lx + L1 * .35, ly + L1); c.lineTo(lx - L2 * .1, ly + L1 + L2); c.lineTo(lx + 46, ly + L1 + L2); c.stroke(); joint(lx + L1 * .35, ly + L1, 8);
-    c.restore();
-  }
-  const tease = $("#tease");
-  function paintTease() {
-    if (!tease) return;
-    const b = tease.getBoundingClientRect(); if (!b.width) return; const dpr = Math.min(devicePixelRatio || 1, 2);
-    tease.width = b.width * dpr; tease.height = b.height * dpr; const c = tease.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0);
-    drawBlueprint(c, b.width, b.height, 77, .9);
-  }
-  function breakSeal(animate) {
-    if (!sec || !paint) return;
-    sec.classList.add("is-broken"); store.set("qg-seal", "broken"); setSecMeta(true);
-    const b = paint.getBoundingClientRect(); const dpr = Math.min(devicePixelRatio || 1, 2);
-    paint.width = b.width * dpr; paint.height = b.height * dpr; const c = paint.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const cx = b.width / 2, cy = b.height * .38, r = rng(Date.now() % 9999);
-    const sparks = Array.from({ length: 90 }, () => { const a = r() * 6.28, v = 120 + r() * 520; return { a, v, len: 8 + r() * 26, col: r() < .6 ? "#ffc83a" : (r() < .5 ? "#ede7db" : "#ff5d63") }; });
-    const t0 = performance.now(), dur = animate && !reduce ? 1100 : 1;
-    (function step(now) {
-      const p = clamp((now - t0) / dur, 0, 1), e = 1 - Math.pow(1 - p, 2);
-      c.clearRect(0, 0, b.width, b.height);
-      drawBlueprint(c, b.width, b.height, 77, .55 * Math.min(1, p * 2));
-      if (p < 1) {
-        c.lineCap = "round";
-        for (const s of sparks) {
-          const d = s.v * e * (dur / 1000), x = cx + Math.cos(s.a) * d, y = cy + Math.sin(s.a) * d + 120 * p * p;
-          c.globalAlpha = 1 - p; c.strokeStyle = s.col; c.lineWidth = 2;
-          c.beginPath(); c.moveTo(x, y); c.lineTo(x - Math.cos(s.a) * s.len, y - Math.sin(s.a) * s.len); c.stroke();
-        }
-        c.globalAlpha = 1; requestAnimationFrame(step);
-      }
-    })(t0);
-  }
-  function earnSeal() {
-    if (sealState() === "broken" || sealState() === "earned") return false;
-    store.set("qg-seal", "earned"); return true;
-  }
-  if (sec) new IntersectionObserver((en) => {
-    if (!en[0].isIntersecting || sealState() !== "earned") return;
-    bigSeal.classList.add("is-cracking");
-    setTimeout(() => { bigSeal.classList.remove("is-cracking"); breakSeal(true); }, reduce ? 0 : 650);
-  }, { threshold: .45 }).observe(sec);
-  const redact = $("#redact"), ghost = redact && redact.querySelector(".ghost");
-  if (ghost && !reduce) {
-    const abc = "ABDEFGHKLMNORSTUVWXYZ";
-    const word = (n) => Array.from({ length: n }, () => abc[(Math.random() * abc.length) | 0]).join("");
-    setInterval(() => {
-      const r0 = redact.getBoundingClientRect(); if (r0.bottom < 0 || r0.top > innerHeight || sec.classList.contains("is-broken")) return;
-      ghost.classList.add("fade");
-      setTimeout(() => { ghost.textContent = word(4 + ((Math.random() * 3) | 0)) + " " + word(4 + ((Math.random() * 3) | 0)); ghost.classList.remove("fade"); }, 900);
-    }, 3200);
-  }
-  const resealBtn = $("#reseal");
-  if (resealBtn) resealBtn.addEventListener("click", () => { sec.classList.remove("is-broken"); store.set("qg-seal", "sealed-again"); setSecMeta(false); const c = paint.getContext("2d"); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, paint.width, paint.height); updateSealProgress(); });
 
   /* ================= mini-game: leaf cutter ================= */
   (function dojoGame() {
@@ -670,8 +571,7 @@
       overText.textContent = nb && score > 0 ? t("play.newbest") : t("play.tryagain");
       startBtn.firstElementChild.textContent = t("play.again"); over.hidden = false;
       const ol = $("#overLink"); ol.hidden = false;
-      if (sealState() === "earned") { ol.href = "#secret"; ol.removeAttribute("target"); ol.dataset.i18n = "sec.seeinside"; }
-      else { ol.href = "https://play.google.com/store/apps/details?id=com.knighthamster.game"; ol.target = "_blank"; ol.dataset.i18n = "play.longer"; }
+      ol.href = "https://play.google.com/store/apps/details?id=com.knighthamster.game"; ol.target = "_blank"; ol.dataset.i18n = "play.longer";
       ol.textContent = t(ol.dataset.i18n);
     }
     window.__dojoLang = () => {
@@ -702,8 +602,6 @@
           if (it.ink) { beep("ink"); for (let k = 0; k < 40; k++) drops.push({ x: it.x, y: it.y, vx: (Math.random() - .5) * 600, vy: (Math.random() - .5) * 600, r: 3 + Math.random() * 14, life: 1, ink: true }); lives = 0; setLives(); state = "dying"; setTimeout(() => end("ink"), 260); return; }
           beep("cut"); strokeHits++;
           const gain = strokeHits; score += gain; scoreEl.textContent = score;
-          updateSealProgress(score);
-          if (score >= UNLOCK && earnSeal()) { floats.push({ x: W / 2 - 80, y: H * .3, txt: t("sec.cracked"), life: 2.2, big: true }); beep("cut"); }
           if (strokeHits > 1) floats.push({ x: it.x, y: it.y, txt: "x" + strokeHits, life: 1 });
           for (const side of [-1, 1]) bits.push({ x: it.x, y: it.y, vx: Math.cos(ang + side * 1.57) * 90 + (b.x - a.x) * 2, vy: Math.sin(ang + side * 1.57) * 90 - 40, rot: it.rot, vr: side * 6, s: it.s, side, life: 1 });
           for (let k = 0; k < 10; k++) drops.push({ x: it.x, y: it.y, vx: (Math.random() - .5) * 260, vy: (Math.random() - .7) * 260, r: 1.5 + Math.random() * 3.5, life: 1 });
@@ -739,7 +637,7 @@
       }
       for (let i = bits.length - 1; i >= 0; i--) { const b = bits[i]; b.vy += 600 * dt; b.x += b.vx * dt; b.y += b.vy * dt; b.rot += b.vr * dt; b.life -= dt * .9; if (b.life <= 0 || b.y > H + 40) { bits.splice(i, 1); continue; } c.globalAlpha = clamp(b.life, 0, 1); drawLeaf(b, b.side); c.globalAlpha = 1; }
       for (let i = drops.length - 1; i >= 0; i--) { const d = drops[i]; d.vy += 500 * dt; d.x += d.vx * dt; d.y += d.vy * dt; d.vx *= .97; d.life -= dt * (d.ink ? .6 : 1.4); if (d.life <= 0) { drops.splice(i, 1); continue; } c.globalAlpha = clamp(d.life, 0, 1); c.fillStyle = d.ink ? "#141312" : "#b5121b"; c.beginPath(); c.arc(d.x, d.y, d.r, 0, 6.28); c.fill(); c.globalAlpha = 1; }
-      for (let i = floats.length - 1; i >= 0; i--) { const f = floats[i]; f.y -= 40 * dt; f.life -= dt; if (f.life <= 0) { floats.splice(i, 1); continue; } c.globalAlpha = Math.min(1, f.life); c.fillStyle = f.big ? "#cf1f28" : "#141312"; c.font = (f.big ? "900 54px" : "900 34px") + " 'Sofia Sans Extra Condensed', sans-serif"; c.fillText(f.txt, f.x + 12, f.y); c.globalAlpha = 1; }
+      for (let i = floats.length - 1; i >= 0; i--) { const f = floats[i]; f.y -= 40 * dt; f.life -= dt; if (f.life <= 0) { floats.splice(i, 1); continue; } c.globalAlpha = Math.min(1, f.life); c.fillStyle = f.big ? "#cf1f28" : "#141312"; c.font = (f.big ? "48px" : "30px") + " 'Reggae One', 'Zen Old Mincho', sans-serif"; c.fillText(f.txt, f.x + 12, f.y); c.globalAlpha = 1; }
       const cutoff = now - 180; while (trailPts.length && trailPts[0].time < cutoff) trailPts.shift();
       if (trailPts.length > 2) {
         const P = trailPts, n = P.length, L = [], R = [], Lr = [], Rr = [];
@@ -848,13 +746,11 @@
   vis($("#stack"), (v) => { stackOn = v; });
   vis($(".path-wrap"), (v) => { trailOn = v; });
   let lastVW = innerWidth;
-  addEventListener("resize", () => { sizeLeaves(); if (Math.abs(innerWidth - lastVW) < 2) return; lastVW = innerWidth; paintSun(false); paintTease(); });
+  addEventListener("resize", () => { sizeLeaves(); if (Math.abs(innerWidth - lastVW) < 2) return; lastVW = innerWidth; paintSun(false); });
 
   applyLang(false);
   syncLangUrl();
-  if (store.get("qg-seal") === "broken") requestAnimationFrame(() => breakSeal(false));
-  updateSealProgress();
-  sizeLeaves(); paintTease();
+  sizeLeaves();
   if (reduce) { tickLeaves(0); }
   runGate();
   requestAnimationFrame(loop);

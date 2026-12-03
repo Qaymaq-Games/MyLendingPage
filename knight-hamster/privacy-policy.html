@@ -1,212 +1,368 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Privacy Policy — The Knight and the Hamster | Qaymaq Games</title>
-<meta name="description" content="Privacy Policy for The Knight and the Hamster (com.knighthamster.game) published by Qaymaq Games, MChJ." />
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-<link rel="icon" href="/favicon.ico" sizes="48x48" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link rel="manifest" href="/site.webmanifest" />
-<style>
-  :root {
-    color-scheme: light;
-    --ink: #161d2b;
-    --muted: #5a667c;
-    --line: #e2e7ef;
-    --bg: #ffffff;
-    --accent: #2b5fa8;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    padding: 40px 20px 96px;
-    background: var(--bg);
-    color: var(--ink);
-    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-  }
-  main { max-width: 760px; margin: 0 auto; }
-  .top-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-bottom: 20px;
-    margin-bottom: 30px;
-    border-bottom: 1px solid var(--line);
-    font-size: 14px;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-  .top-nav a {
-    color: var(--muted);
-    text-decoration: none;
-    font-weight: 600;
-  }
-  .top-nav a:hover {
-    color: var(--accent);
-  }
-  .top-nav .brand-link {
-    color: var(--ink);
-    font-weight: 700;
-    font-size: 16px;
-  }
-  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 6px; }
-  h2 { font-size: 20px; margin: 40px 0 10px; padding-top: 20px; border-top: 1px solid var(--line); }
-  h3 { font-size: 16px; margin: 24px 0 6px; }
-  p, li { margin: 0 0 10px; }
-  ul { padding-left: 22px; }
-  a { color: var(--accent); }
-  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
-  .card {
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 16px 18px;
-    margin: 18px 0;
-    background: #f8fafc;
-  }
-  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
-  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
-  th { color: var(--muted); font-weight: 600; width: 28%; }
-  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-  @media (max-width: 560px) { body { padding: 24px 16px 72px; } h1 { font-size: 23px; } th { width: 35%; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Privacy Policy - The Knight and the Hamster | Qaymaq Games</title>
+  <meta name="description" content="Privacy Policy for The Knight and the Hamster (com.knighthamster.game) published by Qaymaq Games, MChJ.">
+  <meta name="theme-color" content="#f1ede5">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="canonical" href="https://www.qaymaqgames.com/knight-hamster/privacy-policy">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Qaymaq Games">
+  <meta property="og:url" content="https://www.qaymaqgames.com/knight-hamster/privacy-policy">
+  <meta property="og:title" content="Privacy Policy - The Knight and the Hamster | Qaymaq Games">
+  <meta property="og:description" content="Privacy Policy for The Knight and the Hamster (com.knighthamster.game) published by Qaymaq Games, MChJ.">
+  <meta property="og:image" content="https://www.qaymaqgames.com/assets/site/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy - The Knight and the Hamster | Qaymaq Games">
+  <meta name="twitter:description" content="Privacy Policy for The Knight and the Hamster (com.knighthamster.game) published by Qaymaq Games, MChJ.">
+  <meta name="twitter:image" content="https://www.qaymaqgames.com/assets/site/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reggae+One&family=Zen+Old+Mincho:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Boku&text=%E7%8C%AB%E5%B0%81%E4%B8%80%E4%BA%8C%E4%B8%89%E5%9B%9B%E5%A2%A8%E5%87%BA%E9%8D%9B&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/page.css">
+
+  <script>
+    (function () {
+      var l; try { l = localStorage.getItem("qg-lang"); } catch (e) {}
+      if (l !== "en" && l !== "ru") l = (navigator.language || "").toLowerCase().indexOf("ru") === 0 ? "ru" : "en";
+      document.documentElement.setAttribute("data-lang", l); document.documentElement.lang = l;
+    })();
+  </script>
+  <style>
+    .legal-head { padding-top: calc(var(--header-h, 74px) + 34px); padding-bottom: 34px; border-bottom: 1px solid rgba(20,19,18,.14); }
+    .legal-shell { max-width: 820px; }
+    .legal-crumb { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--ink-soft); }
+    .legal-crumb a { color: var(--ink); text-decoration: none; border-bottom: 1px solid rgba(20,19,18,.3); }
+    .legal-crumb a:hover { color: var(--shu); border-bottom-color: var(--shu); }
+    .legal-title-row { display: flex; align-items: flex-start; gap: 18px; }
+    .hanko {
+      flex: 0 0 auto; display: inline-grid; place-items: center;
+      width: 50px; height: 50px; margin-top: 4px;
+      background: var(--shu); color: var(--paper); font-family: var(--f-brush); font-size: 28px;
+      transform: rotate(-3deg); box-shadow: 0 3px 0 rgba(20,19,18,.16);
+    }
+    .legal-h1 { font-family: var(--f-display); font-size: clamp(40px, 6vw, 60px); line-height: .94; margin: 0; text-transform: uppercase; letter-spacing: .01em; color: var(--ink); }
+    .legal-sub { margin: 8px 0 0; font-size: 15px; color: var(--ink-soft); }
+    .legal-sub code { font-family: ui-monospace, Consolas, monospace; font-size: 13px; background: rgba(20,19,18,.07); padding: 2px 6px; }
+    .legal-body { padding-top: 34px; padding-bottom: 72px; }
+    .dossier {
+      background: var(--paper-deep); border-left: 5px solid var(--shu);
+      border-top: 1px solid rgba(20,19,18,.12); border-right: 1px solid rgba(20,19,18,.12); border-bottom: 1px solid rgba(20,19,18,.12);
+      padding: 20px 24px; margin: 0 0 36px;
+    }
+    .dossier-label {
+      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--shu); margin-bottom: 6px;
+    }
+    .dossier p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink); }
+    .legal-sec { padding: 26px 0; border-top: 1px solid rgba(20,19,18,.14); }
+    .legal-sec h2 {
+      font-family: var(--f-display); font-size: 28px; line-height: 1.05;
+      text-transform: uppercase; letter-spacing: .02em; margin: 0 0 12px; color: var(--ink);
+    }
+    .legal-sec h3 { font-size: 17px; font-weight: 700; margin: 20px 0 6px; color: var(--ink); }
+    .legal-sec p, .legal-sec li { font-size: 16px; line-height: 1.65; color: var(--ink-soft); margin: 0 0 10px; }
+    .legal-sec strong { color: var(--ink); }
+    .legal-sec ul, .legal-sec ol { padding-left: 22px; margin: 8px 0 12px; }
+    .legal-sec a { color: var(--shu); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .legal-sec a:hover { color: var(--ink); }
+    .legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 8px; font-size: 15px; }
+    .legal-table th, .legal-table td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid rgba(20,19,18,.14); }
+    .legal-table th { width: 32%; font-weight: 700; color: var(--ink); background: rgba(20,19,18,.04); }
+    .legal-table td { color: var(--ink-soft); }
+    .legal-table code { font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: var(--ink); word-break: break-word; }
+    .contact-strip {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 18px 20px; margin-top: 14px; background: var(--night); color: var(--bone);
+    }
+    .contact-strip a { color: var(--bone); font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(237,231,219,.4); }
+    .contact-strip a:hover { color: var(--shu); border-bottom-color: var(--shu); }
+    .copy-btn {
+      background: var(--shu); color: var(--paper); border: 0; padding: 10px 16px;
+      font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; cursor: pointer;
+    }
+    .copy-btn:hover { background: var(--paper); color: var(--ink); }
+    @media (max-width: 600px) {
+      .legal-title-row { flex-direction: column; gap: 12px; }
+      .legal-table th { width: 38%; }
+    }
+  </style>
 </head>
-<body>
-<main>
+<body data-title-ru="Политика конфиденциальности - The Knight and the Hamster | Qaymaq Games" data-desc-ru="Политика конфиденциальности игры The Knight and the Hamster (com.knighthamster.game) от Qaymaq Games, MChJ.">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="7" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="4"/>
+    </filter>
+    <symbol id="qg" viewBox="76 58 368 300">
+      <path fill="var(--qg-base, #f1ede5)" style="stroke: var(--qg-base, #f1ede5); stroke-width: var(--qg-rim, 0px); stroke-linejoin: round" d="M146.8 76.8 140.8 85.5 133.2 102.5 126.8 123.8 120.8 150.5 116.5 188.5 116.5 207.8 118.2 228.5 115.5 240.0 114.5 253.0 109.8 258.0 93.0 260.5 88.2 262.8 86.0 265.5 86.5 268.5 89.2 271.5 98.0 276.0 111.5 280.0 115.0 285.2 114.2 290.2 111.5 293.2 98.0 297.5 92.0 301.2 91.5 304.2 94.0 307.5 100.5 310.5 112.0 312.8 141.8 313.2 157.8 324.5 172.2 332.2 190.2 339.0 203.5 342.5 218.5 345.0 230.2 338.8 233.2 338.2 237.5 339.5 239.8 341.8 240.8 347.5 268.5 348.2 298.8 346.0 324.8 341.0 342.0 335.5 359.2 327.5 369.2 321.2 370.2 316.8 374.5 313.0 408.0 312.8 420.2 310.2 427.8 305.8 428.5 302.2 427.2 300.5 420.8 297.0 408.5 293.2 405.0 288.0 405.8 283.0 408.5 280.0 428.5 273.0 433.0 269.2 434.0 265.5 432.8 263.5 427.8 260.8 412.2 258.0 407.5 253.0 406.5 239.2 404.0 229.2 405.8 195.0 402.2 194.0 398.8 188.8 399.5 184.0 404.8 179.2 400.0 143.5 393.5 117.0 386.2 95.8 379.2 82.0 371.2 72.8 364.0 68.8 354.0 67.8 348.0 69.5 341.5 73.8 334.2 81.2 328.0 90.0 318.0 108.2 310.8 124.8 306.2 128.8 301.5 129.0 274.0 122.5 257.0 121.5 229.0 126.5 224.8 132.0 220.5 133.2 216.2 132.0 213.5 129.2 197.0 94.8 189.2 83.0 180.0 73.2 172.2 68.8 163.5 67.8 153.8 70.8Z"/>
+      <path fill="currentColor" fill-rule="evenodd" d="M369.5 320.8 361.8 314.8 353.2 306.5 347.5 299.5 343.8 293.8 331.5 294.0 318.8 293.2 300.0 308.8 284.0 320.5 260.5 336.0 240.8 347.5 253.8 348.2 268.5 348.2 280.5 347.8 298.8 346.0 317.5 342.8 331.0 339.2 345.8 334.0 359.2 327.5 364.8 324.2Z M405.8 195.0 402.0 198.8 396.8 205.0 388.2 217.0 388.2 218.0 390.0 221.8 391.2 228.5 391.0 239.5 389.5 247.0 387.5 253.2 382.2 264.8 375.8 275.0 368.8 283.5 363.5 288.2 357.5 291.2 362.2 297.5 368.2 303.5 380.5 313.2 402.0 313.2 413.0 312.0 422.2 309.5 426.0 307.5 427.8 305.8 428.5 304.2 428.5 302.2 427.2 300.5 420.8 297.0 410.5 294.0 396.5 291.8 400.2 284.8 402.0 280.5 412.8 278.8 423.2 275.5 428.5 273.0 431.0 271.2 433.0 269.2 434.0 267.0 434.0 265.5 432.8 263.5 431.0 262.2 427.0 260.5 418.2 258.8 407.0 258.2 407.0 243.0 405.8 235.2 404.0 229.2 404.0 224.5 405.5 210.0Z M368.0 70.5 364.8 69.0 360.8 68.0 352.5 68.0 348.0 69.5 345.2 71.0 339.5 75.5 333.2 82.5 325.2 94.5 318.0 108.2 309.5 127.8 307.8 130.2 306.5 130.5 297.0 127.5 284.8 124.5 274.0 122.5 265.0 121.5 257.0 121.5 249.8 122.2 236.2 124.8 228.0 127.0 244.2 147.0 261.5 170.2 277.2 193.2 291.0 215.5 296.0 212.5 309.8 208.5 323.8 205.8 335.8 204.5 350.8 204.5 358.2 205.2 366.5 206.8 371.2 208.0 376.5 210.0 377.8 210.0 384.5 200.0 390.8 192.2 399.2 183.5 404.8 179.2 403.2 163.2 400.0 143.5 394.8 121.5 390.0 105.8 384.5 91.8 379.2 82.0 374.2 75.5Z M160.2 68.2 156.2 69.5 150.2 73.2 145.8 78.0 140.8 85.5 137.2 92.5 133.2 102.5 129.2 114.8 124.8 131.8 119.5 158.0 117.0 179.8 116.5 188.5 116.5 207.8 118.2 228.5 116.5 234.8 115.0 244.0 115.0 258.5 104.2 258.5 95.8 259.8 92.2 260.8 89.0 262.2 87.0 263.8 86.0 265.5 86.0 267.2 87.0 269.2 89.2 271.5 95.5 275.0 102.5 277.5 108.2 279.0 120.2 280.8 122.0 285.0 125.5 291.5 124.8 292.0 119.5 292.2 110.5 293.8 101.2 296.2 98.0 297.5 93.0 300.2 91.5 302.0 91.5 304.2 92.2 305.8 96.0 308.8 100.5 310.5 107.0 312.0 120.5 313.5 135.8 313.5 142.5 312.8 148.5 318.0 157.8 324.5 163.8 328.0 177.5 334.5 195.5 340.5 210.8 344.0 218.5 345.0 239.0 334.0 261.5 320.2 283.8 305.0 294.0 297.2 302.2 290.2 296.5 286.8 292.8 283.0 290.8 280.0 288.8 275.5 285.5 264.8 283.8 254.8 283.0 245.5 283.0 237.5 283.8 230.2 283.5 228.5 279.5 221.0 269.5 204.8 254.8 182.8 241.2 164.0 227.2 145.8 213.2 129.0 205.8 111.8 199.2 98.8 194.8 91.0 187.2 80.5 180.0 73.2 173.5 69.2 167.8 67.8 163.5 67.8ZM153.8 213.8 155.0 212.0 157.2 210.2 164.2 208.5 170.8 208.5 178.5 210.0 182.8 211.8 181.2 218.0 180.0 227.8 180.0 237.5 181.2 246.5 183.5 254.2 186.5 260.5 189.8 265.0 194.8 269.2 197.2 270.5 200.0 271.2 204.8 271.2 208.5 269.8 212.5 266.2 214.8 263.0 217.5 257.2 220.0 248.8 221.5 239.8 223.8 242.0 228.5 248.5 235.5 260.2 234.0 262.5 227.8 268.8 222.8 272.8 215.8 277.2 206.8 281.2 198.8 283.0 193.0 283.0 186.8 281.5 180.2 278.5 174.0 274.2 166.8 267.2 160.2 258.2 156.0 249.5 153.5 241.5 152.0 231.8 152.2 219.5 153.0 215.5Z"/>
+      <path fill="var(--qg-base, #f1ede5)" d="M201.0 221.5 207.2 226.2 207.5 236.2 206.8 249.8 205.8 256.0 203.8 259.5 202.2 258.2 201.5 256.5 199.5 243.5 199.2 230.5 199.8 225.0Z"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="grain" aria-hidden="true"></div>
 
-<nav class="top-nav" aria-label="Breadcrumb">
-  <a class="brand-link" href="/">← Qaymaq Games</a>
-  <a href="/terms-of-service.html">Terms of Service</a>
-</nav>
+<header class="site-header" data-tone="paper">
+  <nav class="nav wrap" aria-label="Primary">
+    <a class="brand" href="/" data-home aria-label="Qaymaq Games, home" data-label-ru="Qaymaq Games, на главную">
+      <svg aria-hidden="true"><use href="#qg"/></svg>
+      <span class="brand-word">QAYMAQ</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/" data-home><span lang="en">Studio</span><span lang="ru">Студия</span></a></li>
+      <li><a href="/knight-hamster">Knight &amp; Hamster</a></li>
+      <li><a href="/terms"><span lang="en">Terms</span><span lang="ru">Условия</span></a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true"><span>EN</span></button>
+      <button type="button" data-lang="ru" aria-pressed="false"><span>RU</span></button>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-label="Menu" data-label-ru="Меню"><span></span><span></span></button>
+  </nav>
+</header>
 
-<article>
-  <h1>Privacy Policy</h1>
-  <p class="meta">
-    The Knight and the Hamster, Android package <code>com.knighthamster.game</code><br />
-    Effective Date: November 17, 2026
-  </p>
+<main id="top">
+  <section class="legal-head" data-tone="paper">
+    <div class="wrap legal-shell">
+      <div class="legal-crumb">
+        <a href="/" data-home>Qaymaq Games</a>
+        <span aria-hidden="true">/</span>
+        <a href="/knight-hamster">The Knight and the Hamster</a>
+        <span aria-hidden="true">/</span>
+        <span><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span>
+      </div>
+      <div class="legal-title-row">
+        <span class="hanko" aria-hidden="true">墨</span>
+        <div>
+          <h1 class="legal-h1"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></h1>
+          <p class="legal-sub">
+            <span lang="en">The Knight and the Hamster · Package <code>com.knighthamster.game</code> · Effective Date: December 3, 2026</span>
+            <span lang="ru">The Knight and the Hamster · Пакет <code>com.knighthamster.game</code> · Дата вступления в силу: 3 декабря 2026 г.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <p>
-    This game is published by <strong>Qaymaq Games, MChJ</strong> ("we", "our", or "us"), Uzbekistan.
-    This document explains what data is processed when you play our game, by whom, and for what purposes.
-  </p>
+  <section class="wrap legal-shell legal-body" data-tone="paper">
+    <div class="dossier">
+      <span class="dossier-label" lang="en">At a glance</span>
+      <span class="dossier-label" lang="ru">Кратко о главном</span>
+      <p lang="en">
+        <strong>The Knight and the Hamster</strong> has no user accounts and no studio-operated game servers: all gameplay saves, companion levels, village buildings, and settings remain strictly on your device, and ration reminders are scheduled locally with no push server.
+        The game integrates <strong>Google AdMob</strong> for strictly opt-in rewarded video ads and <strong>Google Analytics for Firebase</strong> (gated by Google Consent Mode and <strong>Google UMP</strong> in the EEA, the UK, Switzerland, and applicable U.S. states).
+      </p>
+      <p lang="ru">
+        В игре <strong>The Knight and the Hamster</strong> нет учётных записей студии и наших игровых серверов: весь прогресс, уровни напарника-хомяка, постройки деревни и настройки хранятся только на вашем устройстве, а напоминания о запасе мяса планируются локально без push-серверов.
+        Игра использует <strong>Google AdMob</strong> для исключительно добровольной рекламы за награду и <strong>Google Analytics for Firebase</strong> (с управлением через <strong>Google Consent Mode</strong> и диалог <strong>Google UMP</strong> в ЕЭЗ, Великобритании, Швейцарии и применимых штатах США).
+      </p>
+    </div>
 
-  <div class="card">
-    <p><strong>In short:</strong> the game has no user accounts and no game backend servers operated by us —
-    all of your gameplay saves stay strictly on your own device. We integrate two external Google services:
-    <strong>Google AdMob</strong> for strictly opt-in rewarded video ads, and
-    <strong>Google Analytics for Firebase</strong> (gated by Google Consent Mode / UMP in the EEA, the UK, and Switzerland)
-    to understand gameplay progression, balance, and rewarded ad placement metrics.</p>
+    <div class="legal-sec">
+      <h2><span lang="en">1. Publisher &amp; Contacts</span><span lang="ru">1. Разработчик и контакты</span></h2>
+      <table class="legal-table">
+        <tr>
+          <th><span lang="en">Publisher</span><span lang="ru">Издатель</span></th>
+          <td>Qaymaq Games, MChJ (D-U-N-S: <code>933906925</code>)<br /><span lang="en">Director: Roman Romanovich Polyanskiy</span><span lang="ru">Директор: Полянский Роман Романович</span></td>
+        </tr>
+        <tr>
+          <th><span lang="en">Registered Address</span><span lang="ru">Юридический адрес</span></th>
+          <td><span lang="en">1 Imom Ota Qishlog'i, Samarkand Region, Uzbekistan</span><span lang="ru">Самаркандская область, с. Имом Ота, д. 1, Узбекистан</span></td>
+        </tr>
+        <tr>
+          <th><span lang="en">Support Email</span><span lang="ru">Почта поддержки</span></th>
+          <td><a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a><br /><span lang="en">Backup:</span><span lang="ru">Резервная:</span> <a href="mailto:contact@qaymaqgames.com">contact@qaymaqgames.com</a></td>
+        </tr>
+        <tr>
+          <th><span lang="en">Game Page</span><span lang="ru">Страница игры</span></th>
+          <td><a href="https://www.qaymaqgames.com/knight-hamster">https://www.qaymaqgames.com/knight-hamster</a></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="legal-sec">
+      <h2><span lang="en">2. Data We Do Not Collect Directly</span><span lang="ru">2. Какие данные мы НЕ собираем</span></h2>
+      <p lang="en">
+        We do not ask you to create a studio account or enter your real name, email address, phone number, contact list, photos, camera, microphone, or precise GPS coordinates. All progression stays local to your device rather than being synced to studio servers, and we do not collect real-money payment credentials.
+      </p>
+      <p lang="ru">
+        Мы не требуем создания аккаунта студии и не запрашиваем ваше имя, адрес электронной почты, номер телефона, список контактов, фотографии, камеру, микрофон или точную геолокацию GPS. Весь игровой прогресс хранится на вашем устройстве, не выгружается на серверы студии, а платёжные реквизиты не собираются.
+      </p>
+    </div>
+
+    <div class="legal-sec">
+      <h2><span lang="en">3. Game Saves &amp; Local Reminders</span><span lang="ru">3. Локальные сохранения и уведомления</span></h2>
+      <p lang="en">
+        Your saves stay inside Android's private application sandbox: waves and dungeon depths cleared, high score, gold, meat rations, dungeon keys, relics, village building levels, unlocked companions, volume, vibration, and language settings, plus daily quest and camp chest timers. These records are permanently erased if you uninstall the game or clear app storage in Android settings.
+      </p>
+      <p lang="ru">
+        Сохранения хранятся в закрытой локальной памяти приложения на устройстве: пройденные волны и подземелья, рекорды, золото, запасы мяса, ключи подземелий, реликвии, уровни построек деревни, открытые хомяки-напарники, настройки громкости, вибрации и языка, а также таймеры ежедневных заданий и сундуков. Эти данные безвозвратно удаляются при удалении приложения или очистке его памяти в настройках Android.
+      </p>
+      <p lang="en">
+        Any notification displayed by the game (such as a reminder that meat rations have refilled) is scheduled and triggered strictly locally on your device. There are no server-sent push notifications.
+      </p>
+      <p lang="ru">
+        Уведомления игры (например, напоминание о восполнении запасов мяса) планируются и срабатывают исключительно локально на самом устройстве. Серверные push-уведомления отсутствуют.
+      </p>
+    </div>
+
+    <div class="legal-sec">
+      <h2><span lang="en">4. Third-Party Services &amp; SDKs</span><span lang="ru">4. Сторонние сервисы Google (SDK)</span></h2>
+      <p lang="en">
+        While the core game works completely offline without our own backend, optional advertising and balance telemetry rely on official Google SDKs.
+      </p>
+      <p lang="ru">
+        Сама игра работает полностью офлайн без наших серверов, а для добровольной рекламы и анонимной статистики баланса используются официальные сервисы Google SDK.
+      </p>
+
+      <h3><span lang="en">a) Advertising - Google AdMob (Google LLC)</span><span lang="ru">а) Реклама - Google AdMob (Google LLC)</span></h3>
+      <p lang="en">
+        The game contains <strong>opt-in rewarded video ads only</strong>: a short video plays solely when you tap to watch it for an in-game reward (revive, card reroll, bonus rations, dungeon key, relic slot, camp chest, blessing, or bonus loot). No forced interstitials or unexpected banner ads interrupt play. Google AdMob may process your Android Advertising ID (GAID), coarse IP-based location (country/region), device model, OS version, system language, and ad interaction metrics under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://business.safety.google/adscontrollerterms/" target="_blank" rel="noopener noreferrer">Google Ads Data Processing Terms</a>. Qaymaq Games receives only aggregated counts and revenue statistics. All ad creatives are strictly capped at Google's <strong>Teen</strong> content rating.
+      </p>
+      <p lang="ru">
+        В игре показывается <strong>только добровольная реклама за награду</strong>: короткий ролик запускается исключительно по вашему нажатию для получения награды (второй шанс, смена карт, запас мяса, ключ подземелья, слот реликвии, сундук лагеря, благословение или дополнительная добыча). Принудительная или межстраничная реклама отсутствует. Для доставки рекламы и защиты от накруток Google AdMob может обрабатывать рекламный ID (GAID), IP-адрес (приблизительный регион), модель устройства, версию ОС, язык системы и взаимодействия с роликами согласно <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политике конфиденциальности Google</a> и <a href="https://business.safety.google/adscontrollerterms/" target="_blank" rel="noopener noreferrer">Условиям обработки данных рекламы Google</a>. Студия получает только обезличенные агрегированные отчёты. Допустимый рейтинг рекламы ограничен уровнем <strong>Teen (T)</strong>.
+      </p>
+
+      <h3><span lang="en">b) Gameplay &amp; Funnel Analytics - Google Analytics for Firebase</span><span lang="ru">б) Игровая аналитика - Google Analytics for Firebase</span></h3>
+      <p lang="en">
+        To evaluate game balance, boss progression, and rewarded-ad placement metrics, builds with analytics enabled integrate <strong>Google Analytics for Firebase</strong> alongside standard <strong>Google Play Services</strong> runtime libraries. Subject to your region and consent status, Firebase Analytics may process pseudonymous identifiers (Firebase App Instance ID / Installation ID and, where permitted, GAID), gameplay progression events (tutorial, standard run/dungeon starts and completions, selected relics, virtual currency spend), rewarded ad funnel events, and technical device context (Android OS version, device model, app version, session engagement, coarse IP region) under Google's <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a> documentation. Events are never linked by us to your real-world identity.
+      </p>
+      <p lang="ru">
+        Для настройки баланса сложности, боёв с боссами и эффективности рекламных мест в релизах с подключённой аналитикой используется <strong>Google Analytics for Firebase</strong> со стандартными системными библиотеками Google Play. В зависимости от региона и вашего согласия сервис может обрабатывать псевдонимные идентификаторы экземпляра приложения (Firebase App Instance ID / Installation ID и, где разрешено, GAID), события прохождения (обучение, старты и завершения забегов/подземелий, выбранные реликвии, траты игровой валюты), воронку rewarded-рекламы и технические параметры (версия Android, модель устройства, версия игры, длительность сессии и приблизительный регион по IP) согласно правилам <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Конфиденциальность и безопасность Firebase</a>. Мы не связываем эти события с вашей личностью.
+      </p>
+    </div>
+
+    <div class="legal-sec">
+      <h2><span lang="en">5. User Consent (UMP), Consent Mode &amp; Advertising ID</span><span lang="ru">5. Согласие (UMP), Consent Mode и рекламный ID</span></h2>
+      <p lang="en">
+        If you reside in the European Economic Area (EEA), the United Kingdom, Switzerland, or applicable U.S. states, the game presents Google's certified <strong>User Messaging Platform (UMP)</strong> dialog and honours <strong>Google Consent Mode</strong> signals for both advertising and analytics storage. Where prior consent is required, analytics telemetry and personalized advertising remain inactive until you approve them. You can review or update your choices anytime inside the game via <strong>Settings -&gt; Ads &amp; Data</strong>, or reset/delete your Advertising ID in Android (<em>Settings -&gt; Google -&gt; Ads</em>).
+      </p>
+      <p lang="ru">
+        Если вы находитесь в Европейской экономической зоне (ЕЭЗ), Великобритании, Швейцарии или штатах США с применимым законом о конфиденциальности, игра показывает сертифицированное окно согласия <strong>Google UMP (User Messaging Platform)</strong> и строго следует сигналам <strong>Google Consent Mode</strong> для рекламы и аналитики. Там, где требуется предварительное согласие, аналитическая телеметрия и персонализация рекламы отключены до вашего подтверждения. Вы всегда можете изменить выбор прямо в игре (<strong>Настройки -&gt; Реклама и данные / Settings -&gt; Ads &amp; Data</strong>) или сбросить рекламный ID в Android (<em>Настройки -&gt; Google -&gt; Реклама</em>).
+      </p>
+    </div>
+
+    <div class="legal-sec">
+      <h2><span lang="en">6. Android Permissions Used</span><span lang="ru">6. Разрешения приложения на Android</span></h2>
+      <table class="legal-table">
+        <tr>
+          <th><code>INTERNET</code></th>
+          <td><span lang="en">Loading optional rewarded video ads and sending consented Firebase Analytics telemetry. Core gameplay runs fully offline.</span><span lang="ru">Загрузка добровольных рекламных роликов и отправка согласованной аналитики Firebase. Основная игра работает полностью офлайн.</span></td>
+        </tr>
+        <tr>
+          <th><code>AD_ID</code></th>
+          <td><span lang="en">Accessing the Google Advertising ID for ad frequency capping and analytics attribution on Android 13+.</span><span lang="ru">Доступ к сбрасываемому рекламному идентификатору (GAID) для показа рекламы и аналитики на Android 13+.</span></td>
+        </tr>
+        <tr>
+          <th><code>POST_NOTIFICATIONS</code></th>
+          <td><span lang="en">Showing a local reminder when meat rations finish refilling. Prompted once after the first run; declining does not affect gameplay.</span><span lang="ru">Локальное уведомление о восполнении запасов мяса. Запрашивается один раз после первого забега; отказ не мешает игре.</span></td>
+        </tr>
+        <tr>
+          <th><code>SCHEDULE_EXACT_ALARM</code></th>
+          <td><span lang="en">Triggering the local meat-ration reminder at the scheduled time.</span><span lang="ru">Срабатывание локального напоминания о мясе в нужное время.</span></td>
+        </tr>
+        <tr>
+          <th><code>RECEIVE_BOOT_COMPLETED</code></th>
+          <td><span lang="en">Restoring scheduled local meat reminders if your device reboots.</span><span lang="ru">Восстановление запланированного локального напоминания после перезагрузки телефона.</span></td>
+        </tr>
+        <tr>
+          <th><code>WAKE_LOCK</code></th>
+          <td><span lang="en">Delivering scheduled local notifications cleanly while the device sleeps and completing bundled SDK network callbacks.</span><span lang="ru">Корректная доставка локального уведомления из спящего режима и работа системных библиотек SDK.</span></td>
+        </tr>
+        <tr>
+          <th><code>VIBRATE</code></th>
+          <td><span lang="en">Tactile feedback on strikes, parries, and victories. Can be toggled off anytime in Settings.</span><span lang="ru">Тактильная вибрация при ударах, парировании и победах; отключается в настройках игры.</span></td>
+        </tr>
+        <tr>
+          <th><code>ACCESS_NETWORK_STATE</code></th>
+          <td><span lang="en">Checking connection status before requesting a rewarded ad or telemetry sync.</span><span lang="ru">Проверка состояния сети перед запросом рекламы за награду или аналитики.</span></td>
+        </tr>
+        <tr>
+          <th><code>ACCESS_ADSERVICES_AD_ID</code><br /><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br /><code>ACCESS_ADSERVICES_TOPICS</code></th>
+          <td><span lang="en">Android Privacy Sandbox interfaces declared by Google Ads SDK for ad delivery and attribution without cross-app persistent tracking.</span><span lang="ru">Интерфейсы Android Privacy Sandbox из состава Google Ads SDK для показа и атрибуции рекламы без сквозных идентификаторов.</span></td>
+        </tr>
+        <tr>
+          <th><code>FOREGROUND_SERVICE</code></th>
+          <td><span lang="en">Declared automatically by bundled library dependencies. The game does not launch foreground services of its own.</span><span lang="ru">Добавляется зависимостями библиотек сборки. Сама игра не запускает собственные foreground-сервисы.</span></td>
+        </tr>
+      </table>
+      <p lang="en">
+        None of these permissions allow access to your contacts, photos, media storage, SMS, call history, phone number, camera, microphone, or precise GPS location.
+      </p>
+      <p lang="ru">
+        Игра не запрашивает доступ к контактам, фотографиям, файлам устройства, SMS, звонкам, номеру телефона, камере, микрофону или точному GPS.
+      </p>
+    </div>
+
+    <div class="legal-sec">
+      <h2><span lang="en">7. Audience &amp; Children's Privacy (16+)</span><span lang="ru">7. Возраст игроков и защита детей (16+)</span></h2>
+      <p lang="en">
+        The Knight and the Hamster is intended for general audiences aged <strong>16 and older</strong> and is not targeted at children under 13 (or under 16 in the EEA) under COPPA or GDPR-K. We do not knowingly collect personal information from children. If you believe a child has submitted personal data, email <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a> and we will promptly investigate and delete it.
+      </p>
+      <p lang="ru">
+        Игра The Knight and the Hamster рассчитана на общую аудиторию от <strong>16 лет и старше</strong> и не предназначена для детей младше 13 лет (или младше 16 лет в ЕЭЗ) согласно COPPA и GDPR-K. Мы сознательно не собираем данные детей. Если вы считаете, что ребёнок передал персональные данные, напишите на <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a> для оперативного удаления.
+      </p>
+    </div>
+
+    <div class="legal-sec">
+      <h2><span lang="en">8. Data Deletion Request &amp; Security</span><span lang="ru">8. Удаление данных и безопасность</span></h2>
+      <p lang="en">
+        All SDK network traffic uses HTTPS/TLS encryption. Because all gameplay saves remain strictly on your device, you can erase local data anytime by uninstalling the app or clearing its storage in Android settings (<em>Settings -&gt; Apps -&gt; The Knight and the Hamster -&gt; Storage -&gt; Clear data</em>).
+      </p>
+      <p lang="ru">
+        Весь сетевой трафик SDK передаётся по защищённому протоколу HTTPS/TLS. Так как сохранения находятся только на вашем устройстве, удалить локальные данные можно в любой момент удалением приложения или через настройки Android (<em>Настройки -&gt; Приложения -&gt; The Knight and the Hamster -&gt; Память -&gt; Очистить данные</em>).
+      </p>
+      <p lang="en">
+        To request deletion of associated pseudonymous identifiers (such as your GAID or Firebase App Instance ID) or exercise rights under GDPR, UK GDPR, or applicable U.S. State laws, contact us with the subject line <code>Data Deletion Request - The Knight and the Hamster</code>. All requests are acknowledged and resolved within 30 calendar days.
+      </p>
+      <p lang="ru">
+        Для официального запроса на удаление связанных псевдонимных идентификаторов (GAID, Firebase App Instance ID) или реализации прав по GDPR, UK GDPR и применимым законам штатов США напишите нам с темой <code>Data Deletion Request - The Knight and the Hamster</code>. Все обращения обрабатываются в течение 30 календарных дней.
+      </p>
+      <div class="contact-strip">
+        <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a>
+        <button class="copy-btn" type="button" data-copy="support@qaymaqgames.com"><span lang="en">Copy email</span><span lang="ru">Скопировать email</span></button>
+      </div>
+    </div>
+
+    <div class="legal-sec">
+      <h2><span lang="en">9. Changes to This Policy</span><span lang="ru">9. Изменения политики</span></h2>
+      <p lang="en">
+        When this Privacy Policy is updated, the revised version is published at this URL with an updated effective date at the top, and major updates are highlighted in Google Play release notes.
+      </p>
+      <p lang="ru">
+        При обновлении Политики конфиденциальности новая редакция публикуется на этой странице с обновлённой датой вступления в силу, а важные изменения дополнительно отражаются в заметках к выпуску в Google Play.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" data-tone="night">
+  <div class="wrap foot">
+    <a class="brand" href="/" data-home aria-label="Qaymaq Games, home" data-label-ru="Qaymaq Games, на главную">
+      <svg aria-hidden="true"><use href="#qg"/></svg>
+      <span class="brand-word">QAYMAQ</span>
+    </a>
+    <nav class="foot-links" aria-label="Legal">
+      <a href="/" data-home><span lang="en">Studio</span><span lang="ru">Студия</span></a>
+      <a href="/knight-hamster">The Knight and the Hamster</a>
+      <a href="/terms"><span lang="en">Terms of Service</span><span lang="ru">Условия использования</span></a>
+      <a href="/app-ads.txt">app-ads.txt</a>
+    </nav>
+    <small>&copy; <span id="year">2026</span> Qaymaq Games, MChJ · D-U-N-S 933906925 · <span lang="en">Samarkand Region, Uzbekistan</span><span lang="ru">Самаркандская область, Узбекистан</span></small>
   </div>
-
-  <h2>1. Who Processes Data</h2>
-  <table>
-    <tr><th>Publisher</th><td>Qaymaq Games, MChJ (D-U-N-S: 933906925)<br />Director: Roman Romanovich Polyanskiy</td></tr>
-    <tr><th>Registered Address</th><td>1 Imom Ota Qishlog'i, Samarkand Region, Uzbekistan</td></tr>
-    <tr><th>Support Email</th><td><a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a><br />backup: <a href="mailto:contact@qaymaqgames.com">contact@qaymaqgames.com</a></td></tr>
-    <tr><th>Official Website</th><td><a href="https://www.qaymaqgames.com/">https://www.qaymaqgames.com/</a></td></tr>
-  </table>
-
-  <h2>2. Game Saves and Local Data</h2>
-  <p>We do not ask you to create an account, we do not collect your name, email address, or contact list,
-  and we transmit no gameplay saves to game servers of our own — your progression stays on your device.</p>
-  <p>The game stores your progress in the application's private local sandbox storage on your device:
-  waves and dungeon depths cleared, high score, gold, meat rations, dungeon keys, relics, village building levels, unlocked
-  companions, volume, vibration, and language settings, and daily quest or camp chest timers. These
-  local records are permanently wiped when you uninstall the app or clear its data in Android settings.</p>
-  <p>Any reminders the game displays (such as meat rations refilled) are scheduled and composed locally on your device. There are no
-  server-sent push notifications.</p>
-
-  <h2>3. External SDKs: Advertising &amp; Analytics</h2>
-
-  <h3>3.1 In-Game Advertising (Google AdMob)</h3>
-  <p>The game contains <strong>opt-in rewarded ads only</strong>: a short video that plays solely when you
-  tap to watch it in order to claim an in-game reward — a revive, card reroll, bonus rations, dungeon key,
-  relic slot, camp chest, blessing, or bonus loot.
-  No advertising is ever shown to you unprompted or unexpectedly.</p>
-  <p>Advertising delivery is handled by <strong>Google AdMob</strong> (Google Ireland Limited / Google LLC).
-  As an independent data controller, Google may process:</p>
-  <ul>
-    <li>the device's Android Advertising ID (GAID) — a resettable identifier not tied to your personal identity;</li>
-    <li>your IP address and approximate coarse location derived from it (country, region);</li>
-    <li>device details: hardware model, Android OS version, system language, network connection type;</li>
-    <li>ad interaction telemetry: ad request, impression, view completion, click, or load failure.</li>
-  </ul>
-  <p>This data is utilized to deliver ads, measure campaign efficacy, and combat
-  fraudulent activity. For full details and retention policies, consult Google's documentation:
-  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and
-  <a href="https://business.safety.google/adscontrollerterms/" target="_blank" rel="noopener noreferrer">Google Ads Data Processing Terms</a>.</p>
-  <p>We receive neither your advertising ID nor any personal details about you from Google —
-  we receive only aggregated, anonymized statistics regarding impression counts and revenue.</p>
-
-  <h3>3.2 Gameplay &amp; Funnel Analytics (Google Analytics for Firebase)</h3>
-  <p>To understand game balance, difficulty curves, and rewarded ad placement effectiveness, the game integrates
-  <strong>Google Analytics for Firebase</strong> (alongside standard <strong>Google Play Services</strong> runtime libraries),
-  provided by Google LLC / Google Ireland Limited. Depending on your region and consent choices, Firebase Analytics may process:</p>
-  <ul>
-    <li>pseudonymous app-instance identifiers (Firebase App Instance ID / Installation ID and, where permitted, Android Advertising ID);</li>
-    <li>pseudonymous gameplay events: tutorial completion, standard run and dungeon starts/completions, selected relics, and virtual currency spending;</li>
-    <li>rewarded ad funnel events: when a rewarded offer is displayed, playback starts, and a reward is granted per placement;</li>
-    <li>technical &amp; coarse usage context: Android OS version, hardware model, app version, session engagement duration, and approximate country/region derived from IP.</li>
-  </ul>
-  <p>We do not link analytics events to your real-world identity, and we view only aggregated statistical reports in the Google Firebase and AdMob dashboards.
-  Further information is available in Google's <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a> documentation.</p>
-
-  <h3>3.3 Consent, Google Consent Mode &amp; Personalisation (UMP)</h3>
-  <p>If you reside in the European Economic Area (EEA), the United Kingdom, or Switzerland, the
-  game displays Google's certified consent dialog (User Messaging Platform / UMP) upon first launch and
-  strictly honours <strong>Google Consent Mode</strong> signals for both advertising and analytics storage.
-  In those regions, Google Analytics for Firebase telemetry remains disabled unless and until you grant consent.
-  You can modify your preferences at any time: inside the game, navigate to
-  <strong>Settings → Ads &amp; Data</strong>.</p>
-  <p>Regardless of your geographic location, you can manage or reset ad personalisation directly via Android:
-  <em>Settings → Google → Ads</em>, where you may reset or delete your Advertising ID.
-  Deleting it does not eliminate ads; it simply prevents them from being tailored to your personal interests.</p>
-
-  <h2>4. Age of Players & Child Privacy (COPPA & GDPR-K)</h2>
-  <p>The game is intended for general audiences aged 16 and older and is not targeted at children under 13 (or under 16 in the EEA).
-  We do not knowingly collect personal data from children. If you believe that a
-  child has provided personal information to us, please contact us immediately at
-  <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a>, and we will promptly investigate and purge any such records.</p>
-  <p>All ad creatives are strictly capped at Google's "Teen" maximum content rating — mature or adult-oriented advertising is never permitted in this game.</p>
-
-  <h2>5. Android Application Permissions</h2>
-  <table>
-    <tr><th><code>INTERNET</code></th><td>Downloading rewarded ad video streams and transmitting optional Firebase Analytics telemetry. Core gameplay remains playable offline.</td></tr>
-    <tr><th><code>AD_ID</code></th><td>Accessing the Google Advertising ID for ad mediation and analytics attribution. Required by Google Play policy from Android 13 onwards.</td></tr>
-    <tr><th><code>POST_NOTIFICATIONS</code></th><td>Delivering a single local notification when meat rations have refilled. Prompted once after the first run; declining does not affect gameplay.</td></tr>
-    <tr><th><code>SCHEDULE_EXACT_ALARM</code></th><td>Delivering the local notification at the exact intended minute.</td></tr>
-    <tr><th><code>RECEIVE_BOOT_COMPLETED</code></th><td>Restoring the scheduled local reminder after your device restarts.</td></tr>
-    <tr><th><code>WAKE_LOCK</code></th><td>Delivering the local reminder when the device is asleep.</td></tr>
-    <tr><th><code>VIBRATE</code></th><td>Haptic feedback on hits, parries, and victories. Can be disabled anytime: Settings → Vibration.</td></tr>
-    <tr><th><code>ACCESS_NETWORK_STATE</code></th><td>Verifying network connection before requesting an ad or syncing analytics.</td></tr>
-    <tr><th><code>ACCESS_ADSERVICES_AD_ID</code><br /><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br /><code>ACCESS_ADSERVICES_TOPICS</code></th><td>Android Privacy Sandbox interfaces declared by Google Ads SDK to deliver and measure ads without cross-app persistent identifiers.</td></tr>
-    <tr><th><code>FOREGROUND_SERVICE</code></th><td>Declared by bundled system libraries. The game runs no background or foreground services of its own.</td></tr>
-  </table>
-  <p>None of these permissions grant the game access to your contacts, photos, storage files, precise GPS location,
-  camera, or microphone — no such invasive permissions are requested.</p>
-
-  <h2>6. Your Rights and Data Deletion (Data Deletion Request)</h2>
-  <p>Because we do not operate game servers or user accounts, all gameplay saves reside strictly on your local device. You can permanently erase all local game data at any time by uninstalling the application or clearing its storage in Android settings (<em>Settings → Apps → The Knight and the Hamster → Storage → Clear data</em>).</p>
-  <p><strong>Formal Data Deletion Request:</strong><br />
-  If you wish to submit a formal inquiry or request deletion regarding associated pseudonymous identifiers (such as your Android Advertising ID / GAID or Firebase App Instance ID), please email our support team at <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a> with the subject line <code>Data Deletion Request</code>. Please include your device Advertising ID if applicable. All requests are acknowledged, processed, and resolved within 30 calendar days.</p>
-  <p>For data processed independently by Google AdMob or Google Analytics for Firebase, requests for access, rectification, or erasure may also be managed directly in accordance with Google's privacy policy.</p>
-  <p>If you are located in the EEA, the UK, or Switzerland, you are entitled to all statutory rights under the GDPR and UK GDPR, including the right to withdraw consent to personalised advertising or analytics at any time (see Section 3).</p>
-
-  <h2>7. Changes to this Policy</h2>
-  <p>If this Privacy Policy is updated, the revised version will be published on this page with an updated effective date at the top. Any material changes will additionally be highlighted in Google Play release notes.</p>
-
-  <h2>8. Contact Us</h2>
-  <p>For any questions, concerns, or requests regarding this Privacy Policy, please contact our privacy desk at:
-  <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a>. We respond to all inquiries within 30 days.</p>
-</article>
-
-<footer>
-  &copy; 2026 Qaymaq Games, MChJ. All rights reserved.
 </footer>
 
-</main>
+<script src="/js/page.js"></script>
 </body>
 </html>

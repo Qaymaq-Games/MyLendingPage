@@ -33,10 +33,11 @@
     "description": "Tactical squad survival game for Android: deploy and merge heroes on a 5x7 grid, pick wave buffs, and defend your outpost.",
     "genre": ["Strategy", "Tactical", "Survival"],
     "gamePlatform": "Android",
-    "operatingSystem": "Android 8.0+",
+    "operatingSystem": "Android 7.0+",
     "applicationCategory": "Game",
-    "inLanguage": ["en", "ru"],
+    "inLanguage": ["en", "ru", "es", "pt", "zh", "ko", "ja"],
     "playMode": "SinglePlayer",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.qaymaqgames.outpostzero",
     "author": { "@type": "Organization", "name": "Qaymaq Games, MChJ", "url": "https://www.qaymaqgames.com/" },
     "publisher": { "@type": "Organization", "name": "Qaymaq Games, MChJ" }
   }
@@ -51,10 +52,13 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Golos+Text:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reggae+One&family=Zen+Old+Mincho:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Boku&text=%E7%8C%AB%E5%B0%81%E4%B8%80%E4%BA%8C%E4%B8%89%E5%9B%9B%E5%A2%A8%E5%87%BA%E9%8D%9B&display=swap">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="/css/page.css">
+  <style>
+    .oz-hero .kh-bg { background-image: url('/assets/outpost-zero/feature-graphic-1024x500.jpg'); }
+  </style>
 </head>
 <body data-title-ru="Outpost Zero: тактическое выживание отряда | Qaymaq Games" data-desc-ru="Outpost Zero от Qaymaq Games: тактическая игра на выживание для Android. Расставляйте героев на сетке 5x7, объединяйте бойцов и держите оборону аванпоста.">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -79,10 +83,10 @@
       <span class="brand-word">QAYMAQ</span>
     </a>
     <ul class="nav-links">
+      <li><a href="#trailer"><span lang="en">Trailer</span><span lang="ru">Трейлер</span></a></li>
       <li><a href="#screenshots"><span lang="en">Screenshots</span><span lang="ru">Скриншоты</span></a></li>
       <li><a href="#features"><span lang="en">Features</span><span lang="ru">Об игре</span></a></li>
       <li><a href="#details"><span lang="en">Details</span><span lang="ru">Детали</span></a></li>
-      <li><a href="#get"><span lang="en">Support</span><span lang="ru">Поддержка</span></a></li>
     </ul>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-lang="en" aria-pressed="true"><span>EN</span></button>
@@ -93,7 +97,7 @@
 </header>
 
 <main id="top">
-  <section class="kh-hero" data-tone="paper" aria-labelledby="oz-title">
+  <section class="kh-hero oz-hero" data-tone="paper" aria-labelledby="oz-title">
     <div class="kh-bg" aria-hidden="true"></div>
     <img class="layer plate l-range" src="/assets/site/range.webp" alt="" aria-hidden="true">
     <div class="mist m2" aria-hidden="true"></div>
@@ -101,7 +105,7 @@
       <div>
         <div class="kh-id">
           <img class="kh-icon" src="/assets/outpost-zero/icon.png" alt="Outpost Zero app icon" data-alt-ru="Иконка игры Outpost Zero" width="84" height="84">
-          <span class="stamp"><span lang="en">Coming soon</span><span lang="ru">Скоро релиз</span></span>
+          <span class="stamp stamp--on"><span lang="en">Out now</span><span lang="ru">Вышла</span></span>
         </div>
         <h1 id="oz-title" class="kh-title">Outpost Zero</h1>
         <p class="lead" lang="en">Tactical squad survival on Android. Deploy heroes across a 5×7 grid, merge fighters between waves, pick combat buffs, and hold the line at the last outpost.</p>
@@ -109,11 +113,13 @@
         <dl class="meta">
           <dt><span lang="en">Genre</span><span lang="ru">Жанр</span></dt><dd><span lang="en">Tactical squad survival / merge battler</span><span lang="ru">Тактическое выживание отряда / merge-баттлер</span></dd>
           <dt><span lang="en">Platform</span><span lang="ru">Платформа</span></dt><dd><span lang="en">Android, plays offline</span><span lang="ru">Android, работает офлайн</span></dd>
-          <dt><span lang="en">Languages</span><span lang="ru">Языки</span></dt><dd><span lang="en">English, Russian</span><span lang="ru">Английский, русский</span></dd>
+          <dt><span lang="en">Languages</span><span lang="ru">Языки</span></dt><dd><span lang="en">English, Russian, Spanish, Portuguese, Chinese, Korean, Japanese</span><span lang="ru">Английский, русский, испанский, португальский, китайский, корейский, японский</span></dd>
         </dl>
         <div class="actions">
-          <a class="btn btn--shu" href="#screenshots"><span lang="en">Screenshots</span><span lang="ru">Скриншоты</span></a>
-          <a class="btn btn--ghost" href="/outpost-zero/privacy-policy"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></a>
+          <a class="btn btn--shu" href="https://play.google.com/store/apps/details?id=com.qaymaqgames.outpostzero" target="_blank" rel="noopener noreferrer"><span lang="en">Get it on Google Play</span><span lang="ru">Скачать в Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="btn btn--ghost" data-oz-play href="/outpost-zero/play" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span lang="en">Play demo</span><span lang="ru">Играть в демо</span></a>
+          <a class="btn btn--ghost" href="#trailer"><span lang="en">Watch the trailer</span><span lang="ru">Трейлер</span></a>
+          <a class="btn btn--ghost" href="#screenshots"><span lang="en">Screenshots</span><span lang="ru">Скриншоты</span></a>
         </div>
       </div>
       <div class="phones" aria-hidden="true">
@@ -125,7 +131,23 @@
     <svg class="tear bottom" viewBox="0 0 1440 34" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--night)" d="M0 34V18L22 20L44 21L68 24L82 20L106 21L119 16L141 14L153 9L178 15L187 18L207 19L220 22L228 24L238 18L247 15L262 18L270 24L292 23L314 26L328 28L343 28L360 28L368 28L378 28L394 28L419 23L435 22L450 24L467 18L477 21L488 21L499 19L519 14L527 18L535 15L549 9L572 9L592 9L602 12L616 18L632 17L642 15L660 9L681 15L692 11L707 16L718 10L727 11L750 7L775 6L797 8L811 13L823 13L843 8L863 8L877 6L893 12L919 10L927 7L940 7L966 6L975 6L989 7L1005 6L1023 6L1043 6L1053 6L1067 9L1082 6L1101 6L1123 6L1149 7L1175 6L1195 6L1207 6L1222 9L1237 14L1251 10L1276 7L1296 8L1306 8L1315 6L1326 6L1350 6L1365 11L1385 9L1406 12L1429 10L1440 6V34Z"/></svg>
   </section>
 
-  <section class="band band--night" id="screenshots" data-tone="night" aria-labelledby="shots-title">
+  <section class="band band--night" id="trailer" data-tone="night" aria-labelledby="trailer-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="trailer-title" class="display h2"><span class="brush-u"><span lang="en">Watch the trailer</span><span lang="ru">Трейлер</span></span></h2>
+        <p class="lead" lang="en">Deploy heroes, merge units mid-wave and defend the last human stronghold.</p>
+        <p class="lead" lang="ru">Расставляйте героев, объединяйте бойцов между волнами и удержите последний человеческий оплот.</p>
+      </div>
+      <div class="screen">
+        <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i>
+        <video id="trailerVideo" controls playsinline preload="none" poster="/assets/outpost-zero/feature-graphic-1024x500.jpg" aria-label="Outpost Zero gameplay trailer" data-label-ru="Геймплейный трейлер Outpost Zero">
+          <source src="/assets/outpost-zero/trailer.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--night" id="screenshots" data-tone="night" aria-labelledby="shots-title" style="padding-top: 24px">
     <div class="wrap">
       <div class="sec-head" style="margin-bottom: 40px">
         <h2 id="shots-title" class="display h2"><span class="brush-u"><span lang="en">Inside the game</span><span lang="ru">Внутри игры</span></span></h2>
@@ -193,7 +215,7 @@
         <div class="spec"><dt><span lang="en">Package ID</span><span lang="ru">ID пакета</span></dt><dd><code>com.qaymaqgames.outpostzero</code></dd></div>
         <div class="spec"><dt><span lang="en">Developer and publisher</span><span lang="ru">Разработчик и издатель</span></dt><dd>Qaymaq Games, MChJ · D-U-N-S 933906925</dd></div>
         <div class="spec"><dt><span lang="en">Platform</span><span lang="ru">Платформа</span></dt><dd><span lang="en">Android (Google Play), Android 7.0 or higher</span><span lang="ru">Android (Google Play), Android 7.0 и выше</span></dd></div>
-        <div class="spec"><dt><span lang="en">Languages</span><span lang="ru">Языки</span></dt><dd><span lang="en">English, Russian</span><span lang="ru">Английский, русский</span></dd></div>
+        <div class="spec"><dt><span lang="en">Languages</span><span lang="ru">Языки</span></dt><dd><span lang="en">English, Russian, Spanish, Portuguese, Chinese, Korean, Japanese</span><span lang="ru">Английский, русский, испанский, португальский, китайский, корейский, японский</span></dd></div>
         <div class="spec"><dt><span lang="en">Genre</span><span lang="ru">Жанр</span></dt><dd><span lang="en">Tactical squad survival, merge battler</span><span lang="ru">Тактическое выживание отряда, merge-баттлер</span></dd></div>
         <div class="spec"><dt><span lang="en">Age rating</span><span lang="ru">Возрастной рейтинг</span></dt><dd>16+</dd></div>
         <div class="spec"><dt><span lang="en">Privacy policy</span><span lang="ru">Конфиденциальность</span></dt><dd><a href="/outpost-zero/privacy-policy"><span lang="en">Read the privacy policy</span><span lang="ru">Политика конфиденциальности</span></a></dd></div>
@@ -205,9 +227,14 @@
   <section class="contact" id="get" data-tone="shu" aria-labelledby="get-title">
     <svg class="contact-mark" aria-hidden="true" style="--qg-base: var(--shu); color: var(--ink)"><use href="#qg"/></svg>
     <div class="wrap">
-      <h2 id="get-title" class="display h2"><span class="brush-u"><span lang="en">Player support</span><span lang="ru">Поддержка игроков</span></span></h2>
-      <p class="lead" lang="en">Questions about Outpost Zero, feedback, or data requests? Write to us.</p>
-      <p class="lead" lang="ru">Вопросы по Outpost Zero, обратная связь или запросы по данным? Напишите нам.</p>
+      <h2 id="get-title" class="display h2"><span class="brush-u"><span lang="en">Hold the last outpost</span><span lang="ru">Удержите последний аванпост</span></span></h2>
+      <p class="lead" lang="en">On Google Play now. Stuck on a wave or found a bug? Write to us.</p>
+      <p class="lead" lang="ru">Уже в Google Play. Застряли на волне или нашли баг? Напишите нам.</p>
+      <div class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.qaymaqgames.outpostzero" target="_blank" rel="noopener noreferrer"><span lang="en">Get it on Google Play</span><span lang="ru">Скачать в Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        <a class="btn btn--ghost" data-oz-play href="/outpost-zero/play" target="_blank" rel="noopener noreferrer"><span lang="en">Play demo</span><span lang="ru">Играть в демо</span></a>
+        <a class="btn btn--ghost" href="/outpost-zero/privacy-policy"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></a>
+      </div>
       <div class="addr-list">
         <div class="addr">
           <span class="label"><span lang="en">Player support and data requests</span><span lang="ru">Поддержка игроков и запросы о данных</span></span>

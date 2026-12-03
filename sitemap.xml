@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.qaymaqgames.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.qaymaqgames.com/ru"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.qaymaqgames.com/"/>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,32 +13,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.qaymaqgames.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.qaymaqgames.com/ru"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.qaymaqgames.com/"/>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.qaymaqgames.com/knight-hamster</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.qaymaqgames.com/knight-hamster/play</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.qaymaqgames.com/knight-hamster/privacy-policy</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.qaymaqgames.com/outpost-zero</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.qaymaqgames.com/outpost-zero/play</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.qaymaqgames.com/outpost-zero/privacy-policy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.qaymaqgames.com/modular-arena-2</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>

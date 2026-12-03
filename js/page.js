@@ -33,6 +33,8 @@
       el.setAttribute("aria-label", lang === "ru" ? el.dataset.labelRu : el.dataset.labelEn);
     });
     $$('a[href="/"][data-home]').forEach(a => a.setAttribute("href", lang === "ru" ? "/ru" : "/"));
+    $$('a[data-oz-play]').forEach(a => a.setAttribute("href", "/outpost-zero/play?lang=" + lang));
+  $$('a[data-kh-play]').forEach(a => a.setAttribute("href", "/knight-hamster/play?lang=" + lang));
     document.dispatchEvent(new CustomEvent("qg:lang", { detail: lang }));
   }
   $$(".lang button").forEach(b => b.addEventListener("click", () => {

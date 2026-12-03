@@ -56,7 +56,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Golos+Text:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reggae+One&family=Zen+Old+Mincho:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Boku&text=%E7%8C%AB%E5%B0%81%E4%B8%80%E4%BA%8C%E4%B8%89%E5%9B%9B%E5%A2%A8%E5%87%BA%E9%8D%9B&display=swap">
   <link rel="stylesheet" href="/css/site.css">
 </head>
@@ -134,7 +134,7 @@
       <div class="hero-cta">
         <a class="btn" href="#games"><span data-i18n="hero.cta">Смотреть игры</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
       </div>
-      <a class="hero-now" href="#games" data-i18n="hero.now">Уже в Google Play: The Knight and the Hamster</a>
+      <a class="hero-now" href="#games" data-i18n="hero.now">Все три игры уже в Google Play</a>
     </div>
     <canvas class="leaves" id="leaves" aria-hidden="true"></canvas>
     <svg class="tear bottom" viewBox="0 0 1440 34" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--night)" d="M0 34V18L22 20L44 21L68 24L82 20L106 21L119 16L141 14L153 9L178 15L187 18L207 19L220 22L228 24L238 18L247 15L262 18L270 24L292 23L314 26L328 28L343 28L360 28L368 28L378 28L394 28L419 23L435 22L450 24L467 18L477 21L488 21L499 19L519 14L527 18L535 15L549 9L572 9L592 9L602 12L616 18L632 17L642 15L660 9L681 15L692 11L707 16L718 10L727 11L750 7L775 6L797 8L811 13L823 13L843 8L863 8L877 6L893 12L919 10L927 7L940 7L966 6L975 6L989 7L1005 6L1023 6L1043 6L1053 6L1067 9L1082 6L1101 6L1123 6L1149 7L1175 6L1195 6L1207 6L1222 9L1237 14L1251 10L1276 7L1296 8L1306 8L1315 6L1326 6L1350 6L1365 11L1385 9L1406 12L1429 10L1440 6V34Z"/></svg>
@@ -148,8 +148,8 @@
     <div class="wrap">
       <div class="games-head">
         <h2 id="games-title" class="display h2"><span class="brush-u" style="white-space: pre-line" data-i18n="games.title">Три игры.
-Одна под печатью.</span></h2>
-        <p class="lead" data-i18n="games.lead">Одна уже вышла, вторая куётся, третья пока под печатью. Ключ от неё в игре с листьями ниже.</p>
+Уже в Google Play.</span></h2>
+        <p class="lead" data-i18n="games.lead">Каждая игра ниже доступна офлайн на Android — выберите свиток, посмотрите трейлер или сыграйте в игру с листьями.</p>
       </div>
 
       <div class="stack" id="stack">
@@ -171,7 +171,9 @@
               <p class="desc" data-i18n="kh.desc">Тактические бои картами, верный хомяк-напарник и деревня, которую вы отстраиваете между забегами. На каждой пятой волне новый босс.</p>
               <div class="actions">
                 <a class="btn btn--shu" href="https://play.google.com/store/apps/details?id=com.knighthamster.game" target="_blank" rel="noopener noreferrer"><span data-i18n="kh.play">Скачать в Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+                <a class="btn btn--ghost" data-kh-play href="/knight-hamster/play" target="_blank" rel="noopener noreferrer"><span data-i18n="kh.demo">Играть в демо</span></a>
                 <a class="btn btn--ghost" href="/knight-hamster"><span data-i18n="kh.page">Страница игры</span></a>
+                <a class="btn btn--ghost" href="/knight-hamster/privacy-policy"><span data-i18n="kh.privacy">Политика конфиденциальности</span></a>
               </div>
             </div>
             <div class="phones" aria-label="Screenshots">
@@ -186,7 +188,7 @@
 
         <article class="panel p-kh p-oz" data-game="oz" style="--i:1" aria-labelledby="oz-title">
           <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i><div class="sheet" aria-hidden="true"></div>
-          <span class="stamp" data-i18n="oz.stamp">Скоро</span>
+          <span class="stamp stamp--on" data-i18n="oz.stamp">Вышла</span>
           <div class="kh-feat" style="background-image:url('/assets/outpost-zero/01_battle_lava.png')" aria-hidden="true"></div>
           <div class="panel-in">
             <div>
@@ -195,13 +197,15 @@
               </div>
               <h3 id="oz-title" style="margin-top:16px">Outpost Zero</h3>
               <dl class="meta">
-                <dt data-i18n="m.status">Статус</dt><dd data-i18n="oz.status">Готовится к Google Play</dd>
+                <dt data-i18n="m.status">Статус</dt><dd data-i18n="oz.status">Уже в Google Play</dd>
                 <dt data-i18n="m.genre">Жанр</dt><dd data-i18n="oz.genre">Тактическое выживание отряда</dd>
                 <dt data-i18n="m.platform">Платформа</dt><dd data-i18n="oz.platform">Android, работает офлайн</dd>
               </dl>
               <p class="desc" data-i18n="oz.desc">Расставляйте героев на сетке 5×7, объединяйте бойцов между волнами, выбирайте баффы и держите последний аванпост.</p>
               <div class="actions">
-                <a class="btn btn--shu" href="/outpost-zero"><span data-i18n="oz.page">Страница игры</span></a>
+                <a class="btn btn--shu" href="https://play.google.com/store/apps/details?id=com.qaymaqgames.outpostzero" target="_blank" rel="noopener noreferrer"><span data-i18n="oz.play">Скачать в Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+                <a class="btn btn--ghost" data-oz-play href="/outpost-zero/play" target="_blank" rel="noopener noreferrer"><span data-i18n="oz.demo">Играть в демо</span></a>
+                <a class="btn btn--ghost" href="/outpost-zero"><span data-i18n="oz.page">Страница игры</span></a>
                 <a class="btn btn--ghost" href="/outpost-zero/privacy-policy"><span data-i18n="oz.privacy">Политика конфиденциальности</span></a>
               </div>
             </div>
@@ -209,13 +213,15 @@
               <div class="phone"><img src="/assets/outpost-zero/04_choose_buff.png" alt="Choose tactical wave buffs" loading="lazy"><img class="is-off" alt=""></div>
               <div class="phone"><img src="/assets/outpost-zero/01_battle_lava.png" alt="Hold the outpost against enemy waves" loading="lazy"><img class="is-off" alt=""></div>
               <div class="phone"><img src="/assets/outpost-zero/05_adventure_map.png" alt="Advance through the campaign map" loading="lazy"><img class="is-off" alt=""></div>
+              <button class="trailer-btn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span data-i18n="kh.trailer">Смотреть трейлер</span></button>
+              <button class="trailer-close" type="button" hidden><span class="sr-only" data-i18n="kh.close">Закрыть трейлер</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
             </div>
           </div>
         </article>
 
         <article class="panel p-kh p-ma" data-game="ma" style="--i:2" aria-labelledby="ma-title">
           <i class="rod top" aria-hidden="true"></i><i class="rod bot" aria-hidden="true"></i><div class="sheet" aria-hidden="true"></div>
-          <span class="stamp" data-i18n="ma.stamp">Скоро</span>
+          <span class="stamp stamp--on" data-i18n="ma.stamp">Вышла</span>
           <div class="kh-feat" style="background-image:url('/assets/site/ma2_feat.webp')" aria-hidden="true"></div>
           <div class="panel-in">
             <div>
@@ -224,14 +230,14 @@
               </div>
               <h3 id="ma-title" style="margin-top:16px">Modular Arena 2</h3>
               <dl class="meta">
-                <dt data-i18n="m.status">Статус</dt><dd data-i18n="ma.status">Скоро в Google Play</dd>
+                <dt data-i18n="m.status">Статус</dt><dd data-i18n="ma.status">Уже в Google Play</dd>
                 <dt data-i18n="m.genre">Жанр</dt><dd data-i18n="ma.genre">Тактический меха-автобатлер</dd>
                 <dt data-i18n="m.platform">Платформа</dt><dd data-i18n="ma.platform">Android · 7 языков · 13+</dd>
               </dl>
               <p class="desc" data-i18n="ma.desc">Собирайте кибер-самурайских мехов на тактической сетке 7x5, сливайте модули и проходите экспедиции из 15 боёв в стиле туши суми-э.</p>
               <div class="actions">
-                <a class="btn btn--shu" href="/modular-arena-2"><span data-i18n="ma.page">Страница игры</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-                <a class="btn btn--ghost" href="/modular-arena-2/privacy-policy"><span data-i18n="f.privacy">Политика конфиденциальности</span></a>
+                <a class="btn btn--shu" href="https://play.google.com/store/apps/details?id=com.qaymaqgames.modulararena2" target="_blank" rel="noopener noreferrer"><span data-i18n="ma.play">Скачать в Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+                <a class="btn btn--ghost" href="/modular-arena-2"><span data-i18n="ma.page">Страница игры</span></a>
               </div>
             </div>
             <div class="phones" aria-label="Screenshots">
