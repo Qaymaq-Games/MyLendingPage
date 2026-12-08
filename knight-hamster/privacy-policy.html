@@ -147,8 +147,8 @@
         <div>
           <h1 class="legal-h1"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></h1>
           <p class="legal-sub">
-            <span lang="en">The Knight and the Hamster · Package <code>com.knighthamster.game</code> · Effective Date: December 3, 2026</span>
-            <span lang="ru">The Knight and the Hamster · Пакет <code>com.knighthamster.game</code> · Дата вступления в силу: 3 декабря 2026 г.</span>
+            <span lang="en">The Knight and the Hamster · Package <code>com.knighthamster.game</code> · Effective Date: December 8, 2026</span>
+            <span lang="ru">The Knight and the Hamster · Пакет <code>com.knighthamster.game</code> · Дата вступления в силу: 8 декабря 2026 г.</span>
           </p>
         </div>
       </div>
@@ -160,12 +160,10 @@
       <span class="dossier-label" lang="en">At a glance</span>
       <span class="dossier-label" lang="ru">Кратко о главном</span>
       <p lang="en">
-        <strong>The Knight and the Hamster</strong> has no user accounts and no studio-operated game servers: all gameplay saves, companion levels, village buildings, and settings remain strictly on your device, and ration reminders are scheduled locally with no push server.
-        The game integrates <strong>Google AdMob</strong> for strictly opt-in rewarded video ads and <strong>Google Analytics for Firebase</strong> (gated by Google Consent Mode and <strong>Google UMP</strong> in the EEA, the UK, Switzerland, and applicable U.S. states).
+        <strong>The Knight and the Hamster</strong> has no studio-operated user accounts or private studio game servers. Your progression is stored locally on your device, and supported builds can also back up a copy to Google's <strong>Cloud Firestore</strong> (<strong>Europe, region <code>eur3</code></strong>) via <strong>Firebase Authentication</strong> (using an anonymous player ID or optional <strong>Google Play Games</strong> profile link). Real-money purchases are processed solely by <strong>Google Play Billing</strong> (we never see your card details), optional rewarded video ads are served by <strong>Google AdMob</strong>, and balance/funnel telemetry uses <strong>Google Analytics for Firebase</strong> (gated by <strong>Google Consent Mode</strong> and <strong>Google UMP</strong> in the EEA, the UK, Switzerland, and applicable U.S. states).
       </p>
       <p lang="ru">
-        В игре <strong>The Knight and the Hamster</strong> нет учётных записей студии и наших игровых серверов: весь прогресс, уровни напарника-хомяка, постройки деревни и настройки хранятся только на вашем устройстве, а напоминания о запасе мяса планируются локально без push-серверов.
-        Игра использует <strong>Google AdMob</strong> для исключительно добровольной рекламы за награду и <strong>Google Analytics for Firebase</strong> (с управлением через <strong>Google Consent Mode</strong> и диалог <strong>Google UMP</strong> в ЕЭЗ, Великобритании, Швейцарии и применимых штатах США).
+        В игре <strong>The Knight and the Hamster</strong> нет учётных записей студии и наших собственных серверов. Ваш прогресс хранится на устройстве, а поддерживаемые версии также сохраняют резервную копию в облаке Google <strong>Cloud Firestore</strong> (<strong>Европа, регион <code>eur3</code></strong>) через <strong>Firebase Authentication</strong> (под анонимным идентификатором игрока или привязанным профилем <strong>Google Play Игр</strong>). Покупки обрабатываются исключительно через <strong>Google Play Billing</strong> (мы не видим данные вашей карты), добровольная реклама за награду работает через <strong>Google AdMob</strong>, а игровая статистика - через <strong>Google Analytics for Firebase</strong> (с управлением через <strong>Google Consent Mode</strong> и диалог <strong>Google UMP</strong> в ЕЭЗ, Великобритании, Швейцарии и применимых штатах США).
       </p>
     </div>
 
@@ -194,21 +192,39 @@
     <div class="legal-sec">
       <h2><span lang="en">2. Data We Do Not Collect Directly</span><span lang="ru">2. Какие данные мы НЕ собираем</span></h2>
       <p lang="en">
-        We do not ask you to create a studio account or enter your real name, email address, phone number, contact list, photos, camera, microphone, or precise GPS coordinates. All progression stays local to your device rather than being synced to studio servers, and we do not collect real-money payment credentials.
+        We do not require studio registration and never ask for your real name, email address, phone number, contact list, photos, camera, microphone, or precise GPS coordinates. We do not receive your Play Games display name, email, or profile photo, and we never receive or see bank card or billing payment credentials.
       </p>
       <p lang="ru">
-        Мы не требуем создания аккаунта студии и не запрашиваем ваше имя, адрес электронной почты, номер телефона, список контактов, фотографии, камеру, микрофон или точную геолокацию GPS. Весь игровой прогресс хранится на вашем устройстве, не выгружается на серверы студии, а платёжные реквизиты не собираются.
+        Мы не требуем создания аккаунта студии и не запрашиваем ваше имя, электронную почту, номер телефона, список контактов, фотографии, камеру, микрофон или точную геолокацию GPS. Мы не запрашиваем и не сохраняем имя, почту или фото вашего профиля Play Игр, а также не получаем и не видим данные вашей банковской карты.
       </p>
     </div>
 
     <div class="legal-sec">
-      <h2><span lang="en">3. Game Saves &amp; Local Reminders</span><span lang="ru">3. Локальные сохранения и уведомления</span></h2>
+      <h2><span lang="en">3. Game Saves, Cloud Backup, Purchases &amp; Reminders</span><span lang="ru">3. Сохранения, облако, покупки и уведомления</span></h2>
       <p lang="en">
-        Your saves stay inside Android's private application sandbox: waves and dungeon depths cleared, high score, gold, meat rations, dungeon keys, relics, village building levels, unlocked companions, volume, vibration, and language settings, plus daily quest and camp chest timers. These records are permanently erased if you uninstall the game or clear app storage in Android settings.
+        Your saves stay inside Android's private application sandbox: waves and dungeon depths cleared, high score, gold, meat rations, dungeon keys, crystals, relics, village building levels, unlocked companions, volume, vibration, and language settings, plus daily quest, camp chest timers, and granted purchase order markers. These local records are permanently erased if you uninstall the game or clear app storage in Android settings.
       </p>
       <p lang="ru">
-        Сохранения хранятся в закрытой локальной памяти приложения на устройстве: пройденные волны и подземелья, рекорды, золото, запасы мяса, ключи подземелий, реликвии, уровни построек деревни, открытые хомяки-напарники, настройки громкости, вибрации и языка, а также таймеры ежедневных заданий и сундуков. Эти данные безвозвратно удаляются при удалении приложения или очистке его памяти в настройках Android.
+        Локальные сохранения хранятся в закрытой памяти приложения на устройстве: пройденные волны и подземелья, рекорды, золото, запасы мяса, ключи подземелий, кристаллы, реликвии, уровни построек деревни, открытые хомяки-напарники, настройки громкости, вибрации и языка, таймеры ежедневных заданий и сундуков, а также отметки выданных покупок. Эти локальные записи удаляются при удалении приложения или через «Очистить данные» в настройках Android.
       </p>
+
+      <h3><span lang="en">a) Cloud Save (Firebase Authentication &amp; Cloud Firestore)</span><span lang="ru">а) Облачное сохранение (Firebase Authentication и Cloud Firestore)</span></h3>
+      <p lang="en">
+        To protect your progress and purchases when switching or resetting devices, supported builds store a backup copy in <strong>Cloud Firestore</strong> (Google Ireland Limited / Google LLC, database region <strong>Europe - <code>eur3</code></strong>). The app obtains a pseudonymous player ID from <strong>Firebase Authentication</strong> (using an anonymous player identifier, or linking your <strong>Google Play Games</strong> profile when Play Games sign-in is configured and available) and saves the same gameplay records (excluding device-specific sound, vibration, and language settings), device model label, and save timestamp under your player ID. Firestore security rules restrict reads and writes strictly to your authenticated app session. Cloud copies are retained while you play and can be deleted upon request (see Section 8).
+      </p>
+      <p lang="ru">
+        Чтобы ваш прогресс и покупки не пропали при смене или сбросе устройства, поддерживаемые версии игры хранят резервную копию в сервисе <strong>Cloud Firestore</strong> (Google Ireland Limited / Google LLC, регион хранения - <strong>Европа, <code>eur3</code></strong>). Приложение получает псевдонимный идентификатор игрока в <strong>Firebase Authentication</strong> (случайный анонимный идентификатор либо привязанный профиль <strong>Google Play Игр</strong>, если вход в Play Игры активен и доступен) и сохраняет копию игрового прогресса (без локальных настроек звука, вибрации и языка), название модели устройства и время сохранения. Правила доступа Firestore разрешают чтение и обновление документа только с вашим идентификатором сессии. Облачная копия хранится, пока вы играете, и может быть удалена по вашему запросу (см. раздел 8).
+      </p>
+
+      <h3><span lang="en">b) In-App Purchases &amp; Subscriptions (Google Play Billing)</span><span lang="ru">б) Покупки и подписки (Google Play Billing)</span></h3>
+      <p lang="en">
+        The game offers optional one-time in-app items (crystals, starter and chapter packs, key bundles) and the <strong>Rewards Without Ads</strong> subscription. All payment checkout, billing verification, refunds, and subscription management are handled exclusively by <strong>Google Play</strong> under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>. From Google Play, the app receives only transaction metadata - order ID, product/plan identifier, purchase timestamp, and entitlement state (active/pending/cancelled) - strictly to deliver items, avoid duplicate grants, and restore purchases. Order IDs are stored in your local save and cloud save copy.
+      </p>
+      <p lang="ru">
+        В игре доступны необязательные разовые покупки (кристаллы, стартовый набор, наборы главы и ключей) и подписка <strong>«Награды без ролика»</strong>. Всю оплату, проверку платежей, возвраты и управление подпиской проводит исключительно <strong>Google Play</strong> по своим правилам и <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политике конфиденциальности Google</a>. От Google Play приложение получает только метаданные транзакции - номер заказа, идентификатор товара или плана, время и статус покупки (активна/ожидает/отменена) - чтобы выдать покупку, исключить повторное начисление и восстановить доступ на новом телефоне. Номера заказов хранятся в локальном и облачном сохранении.
+      </p>
+
+      <h3><span lang="en">c) Local Reminders</span><span lang="ru">в) Локальные уведомления</span></h3>
       <p lang="en">
         Any notification displayed by the game (such as a reminder that meat rations have refilled) is scheduled and triggered strictly locally on your device. There are no server-sent push notifications.
       </p>
@@ -234,12 +250,12 @@
         В игре показывается <strong>только добровольная реклама за награду</strong>: короткий ролик запускается исключительно по вашему нажатию для получения награды (второй шанс, смена карт, запас мяса, ключ подземелья, слот реликвии, сундук лагеря, благословение или дополнительная добыча). Принудительная или межстраничная реклама отсутствует. Для доставки рекламы и защиты от накруток Google AdMob может обрабатывать рекламный ID (GAID), IP-адрес (приблизительный регион), модель устройства, версию ОС, язык системы и взаимодействия с роликами согласно <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политике конфиденциальности Google</a> и <a href="https://business.safety.google/adscontrollerterms/" target="_blank" rel="noopener noreferrer">Условиям обработки данных рекламы Google</a>. Студия получает только обезличенные агрегированные отчёты. Допустимый рейтинг рекламы ограничен уровнем <strong>Teen (T)</strong>.
       </p>
 
-      <h3><span lang="en">b) Gameplay &amp; Funnel Analytics - Google Analytics for Firebase</span><span lang="ru">б) Игровая аналитика - Google Analytics for Firebase</span></h3>
+      <h3><span lang="en">b) Gameplay &amp; Purchase Analytics - Google Analytics for Firebase</span><span lang="ru">б) Игровая и платёжная аналитика - Google Analytics for Firebase</span></h3>
       <p lang="en">
-        To evaluate game balance, boss progression, and rewarded-ad placement metrics, builds with analytics enabled integrate <strong>Google Analytics for Firebase</strong> alongside standard <strong>Google Play Services</strong> runtime libraries. Subject to your region and consent status, Firebase Analytics may process pseudonymous identifiers (Firebase App Instance ID / Installation ID and, where permitted, GAID), gameplay progression events (tutorial, standard run/dungeon starts and completions, selected relics, virtual currency spend), rewarded ad funnel events, and technical device context (Android OS version, device model, app version, session engagement, coarse IP region) under Google's <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a> documentation. Events are never linked by us to your real-world identity.
+        To evaluate game balance, boss progression, shop usability, and rewarded-ad placement metrics, builds with analytics enabled integrate <strong>Google Analytics for Firebase</strong> alongside standard <strong>Google Play Services</strong> runtime libraries. Subject to your region and consent status, Firebase Analytics may process pseudonymous identifiers (Firebase App Instance ID / Installation ID and, where permitted, GAID), gameplay progression events (tutorial, standard run/dungeon starts and completions, selected relics, village builds, shop opens/views), rewarded ad funnel events, in-app purchase revenue/product reporting received from Google Play, and technical device context (Android OS version, device model, app version, session engagement, coarse IP region) under Google's <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a> documentation. Events are never linked by us to your real-world identity.
       </p>
       <p lang="ru">
-        Для настройки баланса сложности, боёв с боссами и эффективности рекламных мест в релизах с подключённой аналитикой используется <strong>Google Analytics for Firebase</strong> со стандартными системными библиотеками Google Play. В зависимости от региона и вашего согласия сервис может обрабатывать псевдонимные идентификаторы экземпляра приложения (Firebase App Instance ID / Installation ID и, где разрешено, GAID), события прохождения (обучение, старты и завершения забегов/подземелий, выбранные реликвии, траты игровой валюты), воронку rewarded-рекламы и технические параметры (версия Android, модель устройства, версия игры, длительность сессии и приблизительный регион по IP) согласно правилам <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Конфиденциальность и безопасность Firebase</a>. Мы не связываем эти события с вашей личностью.
+        Для настройки баланса сложности, боёв с боссами, удобства магазина и эффективности рекламных мест в релизах с подключённой аналитикой используется <strong>Google Analytics for Firebase</strong> со стандартными системными библиотеками Google Play. В зависимости от региона и вашего согласия сервис может обрабатывать псевдонимные идентификаторы экземпляра приложения (Firebase App Instance ID / Installation ID и, где разрешено, GAID), события прохождения (обучение, старты и завершения забегов/подземелий, выбранные реликвии, постройки деревни, открытие магазина и просмотр товаров), воронку rewarded-рекламы, отчётность по внутриигровым покупкам (товар и сумма от Google Play) и технические параметры (версия Android, модель устройства, версия игры, длительность сессии и приблизительный регион по IP) согласно правилам <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Конфиденциальность и безопасность Firebase</a>. Мы не связываем эти события с вашей личностью.
       </p>
     </div>
 
@@ -296,6 +312,10 @@
           <th><code>FOREGROUND_SERVICE</code></th>
           <td><span lang="en">Declared automatically by bundled library dependencies. The game does not launch foreground services of its own.</span><span lang="ru">Добавляется зависимостями библиотек сборки. Сама игра не запускает собственные foreground-сервисы.</span></td>
         </tr>
+        <tr>
+          <th><code>com.android.vending.BILLING</code></th>
+          <td><span lang="en">Processing optional in-app purchases and subscriptions securely through Google Play. Grants the game no access to payment card details.</span><span lang="ru">Обработка необязательных покупок и подписок через Google Play. Не даёт игре доступа к данным банковской карты.</span></td>
+        </tr>
       </table>
       <p lang="en">
         None of these permissions allow access to your contacts, photos, media storage, SMS, call history, phone number, camera, microphone, or precise GPS location.
@@ -318,16 +338,16 @@
     <div class="legal-sec">
       <h2><span lang="en">8. Data Deletion Request &amp; Security</span><span lang="ru">8. Удаление данных и безопасность</span></h2>
       <p lang="en">
-        All SDK network traffic uses HTTPS/TLS encryption. Because all gameplay saves remain strictly on your device, you can erase local data anytime by uninstalling the app or clearing its storage in Android settings (<em>Settings -&gt; Apps -&gt; The Knight and the Hamster -&gt; Storage -&gt; Clear data</em>).
+        All SDK and cloud network traffic uses HTTPS/TLS encryption. You can erase local save data anytime by uninstalling the app or clearing its storage in Android settings (<em>Settings -&gt; Apps -&gt; The Knight and the Hamster -&gt; Storage -&gt; Clear data</em>).
       </p>
       <p lang="ru">
-        Весь сетевой трафик SDK передаётся по защищённому протоколу HTTPS/TLS. Так как сохранения находятся только на вашем устройстве, удалить локальные данные можно в любой момент удалением приложения или через настройки Android (<em>Настройки -&gt; Приложения -&gt; The Knight and the Hamster -&gt; Память -&gt; Очистить данные</em>).
+        Весь сетевой трафик SDK и облачных сохранений передаётся по защищённому протоколу HTTPS/TLS. Локальные данные можно удалить в любой момент удалением приложения или через настройки Android (<em>Настройки -&gt; Приложения -&gt; The Knight and the Hamster -&gt; Память -&gt; Очистить данные</em>).
       </p>
       <p lang="en">
-        To request deletion of associated pseudonymous identifiers (such as your GAID or Firebase App Instance ID) or exercise rights under GDPR, UK GDPR, or applicable U.S. State laws, contact us with the subject line <code>Data Deletion Request - The Knight and the Hamster</code>. All requests are acknowledged and resolved within 30 calendar days.
+        To request deletion of your <strong>Cloud Firestore backup</strong> (stored under your anonymous or Play Games Firebase player ID) and associated pseudonymous identifiers (such as your GAID or Firebase App Instance ID), or to exercise rights under GDPR, UK GDPR, or applicable U.S. State laws, email us with the subject line <code>Data Deletion Request - The Knight and the Hamster</code> and include any player/device identifier you wish removed. All requests are acknowledged and completed within 30 calendar days.
       </p>
       <p lang="ru">
-        Для официального запроса на удаление связанных псевдонимных идентификаторов (GAID, Firebase App Instance ID) или реализации прав по GDPR, UK GDPR и применимым законам штатов США напишите нам с темой <code>Data Deletion Request - The Knight and the Hamster</code>. Все обращения обрабатываются в течение 30 календарных дней.
+        Для удаления вашего <strong>облачного сохранения в Cloud Firestore</strong> и связанных псевдонимных идентификаторов (идентификатор Firebase Auth, GAID, Firebase App Instance ID), а также для реализации прав по GDPR, UK GDPR и применимым законам штатов США напишите нам с темой <code>Data Deletion Request - The Knight and the Hamster</code>. Все обращения обрабатываются и выполняются в течение 30 календарных дней.
       </p>
       <div class="contact-strip">
         <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a>
