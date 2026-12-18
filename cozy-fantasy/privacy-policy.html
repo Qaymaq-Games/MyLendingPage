@@ -44,15 +44,16 @@
     .legal-crumb a { color: var(--ink); text-decoration: none; border-bottom: 1px solid rgba(20,19,18,.3); }
     .legal-crumb a:hover { color: var(--shu); border-bottom-color: var(--shu); }
     .legal-title-row { display: flex; align-items: flex-start; gap: 18px; }
+    .legal-title-row > div { min-width: 0; flex: 1; }
     .hanko {
       flex: 0 0 auto; display: inline-grid; place-items: center;
       width: 50px; height: 50px; margin-top: 4px;
       background: var(--shu); color: var(--paper); font-family: var(--f-brush); font-size: 28px;
       transform: rotate(-3deg); box-shadow: 0 3px 0 rgba(20,19,18,.16);
     }
-    .legal-h1 { font-family: var(--f-display); font-size: clamp(40px, 6vw, 60px); line-height: .94; margin: 0; text-transform: uppercase; letter-spacing: .01em; color: var(--ink); }
-    .legal-sub { margin: 8px 0 0; font-size: 15px; color: var(--ink-soft); }
-    .legal-sub code { font-family: ui-monospace, Consolas, monospace; font-size: 13px; background: rgba(20,19,18,.07); padding: 2px 6px; }
+    .legal-h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(24px, 4.8vw, 48px); line-height: 1.06; margin: 0; text-transform: none; letter-spacing: 0; color: var(--ink); overflow-wrap: anywhere; }
+    .legal-sub { margin: 8px 0 0; font-size: 15px; color: var(--ink-soft); overflow-wrap: anywhere; }
+    .legal-sub code { font-family: ui-monospace, Consolas, monospace; font-size: 13px; background: rgba(20,19,18,.07); padding: 2px 6px; overflow-wrap: anywhere; }
     .legal-body { padding-top: 34px; padding-bottom: 72px; }
     .dossier {
       background: var(--paper-deep); border-left: 5px solid var(--shu);
@@ -66,14 +67,14 @@
     .dossier p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink); }
     .legal-sec { padding: 26px 0; border-top: 1px solid rgba(20,19,18,.14); }
     .legal-sec h2 {
-      font-family: var(--f-display); font-size: 28px; line-height: 1.05;
-      text-transform: uppercase; letter-spacing: .02em; margin: 0 0 12px; color: var(--ink);
+      font-family: var(--f-display); font-weight: 400; font-size: 26px; line-height: 1.1;
+      text-transform: none; letter-spacing: 0; margin: 0 0 12px; color: var(--ink);
     }
     .legal-sec h3 { font-size: 17px; font-weight: 700; margin: 20px 0 6px; color: var(--ink); }
     .legal-sec p, .legal-sec li { font-size: 16px; line-height: 1.65; color: var(--ink-soft); margin: 0 0 10px; }
     .legal-sec strong { color: var(--ink); }
     .legal-sec ul, .legal-sec ol { padding-left: 22px; margin: 8px 0 12px; }
-    .legal-sec a { color: var(--shu); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .legal-sec a { color: var(--shu); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
     .legal-sec a:hover { color: var(--ink); }
     .legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 8px; font-size: 15px; }
     .legal-table th, .legal-table td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid rgba(20,19,18,.14); }
@@ -84,11 +85,11 @@
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
       padding: 18px 20px; margin-top: 14px; background: var(--night); color: var(--bone);
     }
-    .contact-strip a { color: var(--bone); font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(237,231,219,.4); }
+    .contact-strip a { color: var(--bone); font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(237,231,219,.4); overflow-wrap: anywhere; }
     .contact-strip a:hover { color: var(--shu); border-bottom-color: var(--shu); }
     .copy-btn {
       background: var(--shu); color: var(--paper); border: 0; padding: 10px 16px;
-      font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; cursor: pointer;
+      font-family: var(--f-display); font-weight: 400; font-size: 14px; letter-spacing: .04em; text-transform: none; cursor: pointer;
     }
     .copy-btn:hover { background: var(--paper); color: var(--ink); }
     @media (max-width: 600px) {
@@ -212,11 +213,11 @@
       </ul>
       <p lang="en">
         This data is used for ad delivery, frequency capping, measurement, and fraud prevention. In the EEA, UK, Switzerland, and applicable U.S. states, consent is requested via Google's <strong>User Messaging Platform (UMP)</strong> before personalized ads are shown; you can change your choice anytime in <strong>Settings -&gt; Ad consent</strong>.
-        <br />Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        <br />Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a> · How Google uses data from partner sites: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
       </p>
       <p lang="ru">
         Эти данные используются для показа, ограничения частоты, подсчёта рекламы и защиты от мошенничества. В ЕЭЗ, Великобритании, Швейцарии и применимых штатах США перед показом персонализированной рекламы запрашивается согласие через форму <strong>Google UMP</strong>; изменить выбор можно в любой момент в меню <strong>Настройки -&gt; Согласие на рекламу</strong>.
-        <br />Политика Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        <br />Политика Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a> · Как Google использует данные партнёрских приложений: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
       </p>
     </div>
 
@@ -259,10 +260,10 @@
         Весь сетевой обмен SDK-библиотек защищён шифрованием HTTPS/TLS. Удаление Cozy Fantasy или очистка памяти приложения в настройках Android мгновенно стирает все локальные сохранения. Сбросить или удалить рекламный идентификатор можно в настройках Android (<em>Google -&gt; Реклама</em>).
       </p>
       <p lang="en">
-        For privacy inquiries or data deletion requests under GDPR, UK GDPR, or U.S. state laws, contact us with subject <code>Data Deletion Request - Cozy Fantasy</code>.
+        For privacy inquiries or data deletion requests under GDPR, UK GDPR, or U.S. state laws, email <code>support@qaymaqgames.com</code> with subject <code>Data Deletion Request - Cozy Fantasy</code> and include your Android Advertising ID (GAID) if applicable. We process verified requests within <strong>30 calendar days</strong>.
       </p>
       <p lang="ru">
-        По вопросам конфиденциальности и запросам на удаление данных по GDPR, UK GDPR или законам штатов США пишите нам с темой <code>Data Deletion Request - Cozy Fantasy</code>.
+        По вопросам конфиденциальности и запросам на удаление данных по GDPR, UK GDPR или законам штатов США пишите на <code>support@qaymaqgames.com</code> с темой <code>Data Deletion Request - Cozy Fantasy</code>, указав при наличии рекламный идентификатор (GAID). Мы рассматриваем обращения в течение <strong>30 календарных дней</strong>.
       </p>
       <div class="contact-strip">
         <a href="mailto:support@qaymaqgames.com">support@qaymaqgames.com</a>

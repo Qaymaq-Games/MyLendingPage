@@ -24,15 +24,15 @@
     "hero.cta": ["See the games", "Смотреть игры"],
     "hero.tag": ["<span>Small</span><span>Ideas</span><span>Big</span><span>Worlds</span>", "<span>Маленькие</span><span>Идеи</span><span>Большие</span><span>Миры</span>"],
     "hero.tagline": ["Small ideas · Big worlds", "Маленькие идеи · Большие миры"],
-    "hero.now": ["All three games now on Google Play", "Все три игры уже в Google Play"],
+    "hero.now": ["Three games on Google Play · Cozy Fantasy coming soon", "Три игры в Google Play · Cozy Fantasy скоро"],
     "m.status": ["Status", "Статус"],
-    "kh.stamp": ["Out now", "Вышла"], "oz.stamp": ["Out now", "Вышла"], "ma.stamp": ["Out now", "Вышла"],
+    "kh.stamp": ["Out now", "Вышла"], "oz.stamp": ["Out now", "Вышла"], "ma.stamp": ["Out now", "Вышла"], "cf.stamp": ["Coming soon", "Скоро"],
     "play.longer": ["Want a longer run? Play The Knight and the Hamster", "Хотите забег подольше? Сыграйте в The Knight and the Hamster"],
     "kh.trailer": ["Watch the trailer", "Смотреть трейлер"],
     "kh.close": ["Close the trailer", "Закрыть трейлер"],
     "gate.skip": ["Skip intro", "Пропустить"],
-    "games.title": ["Three games.\nOut now.", "Три игры.\nУже в Google Play."],
-    "games.lead": ["All three titles are playable offline on Android — pick a scroll, watch a trailer, or try our leaf game below.", "Каждая игра ниже доступна офлайн на Android — выберите свиток, посмотрите трейлер или сыграйте в игру с листьями."],
+    "games.title": ["Four games.\nThree out now.", "Четыре игры.\nТри уже вышли."],
+    "games.lead": ["Three titles are out now offline on Android, and Cozy Fantasy is preparing for launch - pick a scroll, try a demo, or watch a trailer.", "Три игры уже доступны офлайн на Android, а Cozy Fantasy готовится к выходу - выберите свиток, сыграйте в демо или посмотрите трейлер."],
     "m.genre": ["Genre", "Жанр"],
     "m.platform": ["Platform", "Платформа"],
     "m.release": ["Release", "Релиз"],
@@ -58,6 +58,12 @@
     "ma.desc": ["Build cyberpunk-samurai mechs on a 7x5 tactical grid, merge modules and push through 15-battle expeditions in sumi-e ink style.", "Собирайте кибер-самурайских мехов на тактической сетке 7x5, сливайте модули и проходите экспедиции из 15 боёв в стиле туши суми-э."],
     "ma.play": ["Get it on Google Play", "Скачать в Google Play"],
     "ma.page": ["Game page", "Страница игры"],
+    "cf.status": ["Coming soon to Google Play", "Скоро в Google Play"],
+    "cf.genre": ["Cozy merge puzzle", "Уютный merge-пазл"],
+    "cf.platform": ["Android · offline · 9 languages", "Android · офлайн · 9 языков"],
+    "cf.desc": ["Merge flowers, hatch cute dragons, foxes and griffins, and restore 8 magical watercolor islands without timers or rush.", "Сливайте цветы, выращивайте дракончиков, лис и грифонов и оживляйте 8 волшебных акварельных островов без спешки и таймеров."],
+    "cf.page": ["Game page", "Страница игры"],
+    "cf.privacy": ["Privacy Policy", "Политика конфиденциальности"],
     "play.title": ["Slash the falling leaves", "Рубите падающие листья"],
     "play.desc": ["The cat guards the pass. Swipe across red leaves to cut them. Three leaves on the ground and the round is over. Cut a drop of ink and it ends at once.", "Кот охраняет перевал. Проведите по красным листьям, чтобы разрубить их. Три листа на земле, и раунд окончен. Разрубите каплю туши, и он закончится сразу."],
     "play.score": ["Score", "Счёт"],
@@ -92,7 +98,7 @@
     "f.privacy": ["Privacy Policy", "Политика конфиденциальности"],
     "f.terms": ["Terms of Service", "Условия использования"],
     "f.place": ["Samarkand Region, Uzbekistan", "Самаркандская область, Узбекистан"],
-    "marquee": ["The Knight and the Hamster|Outpost Zero|Modular Arena 2|Samarkand", "The Knight and the Hamster|Outpost Zero|Modular Arena 2|Самарканд"],
+    "marquee": ["The Knight and the Hamster|Outpost Zero|Modular Arena 2|Cozy Fantasy|Samarkand", "The Knight and the Hamster|Outpost Zero|Modular Arena 2|Cozy Fantasy|Самарканд"],
   };
   const onRuPath = /^\/ru(\/|$)/.test(location.pathname);
   let lang = onRuPath ? "ru" : (store.get("qg-lang") || ((navigator.language || "en").toLowerCase().startsWith("ru") ? "ru" : "en"));
@@ -331,6 +337,7 @@
 
   /* ================= phone screenshots carousel & trailers ================= */
   const OZ_LIST = ["/assets/outpost-zero/01_battle_lava.png", "/assets/outpost-zero/02_battle_snow.png", "/assets/outpost-zero/03_battle_wasteland.png", "/assets/outpost-zero/04_choose_buff.png", "/assets/outpost-zero/05_adventure_map.png", "/assets/outpost-zero/06_heroes.png", "/assets/outpost-zero/07_shop.png", "/assets/outpost-zero/08_victory_reward.png"];
+  const OZ_RU_LIST = ["/assets/outpost-zero/ru/01_battle.png", "/assets/outpost-zero/ru/02_snow.png", "/assets/outpost-zero/ru/03_hero_card.png", "/assets/outpost-zero/ru/04_buffs.png", "/assets/outpost-zero/ru/05_map.png", "/assets/outpost-zero/ru/06_heroes.png", "/assets/outpost-zero/ru/07_shop.png", "/assets/outpost-zero/ru/08_reward.png"];
   const GAME_MEDIA = {
     kh: {
       shots: {
@@ -344,10 +351,10 @@
       trailer: "/assets/knight-hamster/trailer.mp4"
     },
     oz: {
-      shots: { en: OZ_LIST, ru: OZ_LIST },
+      shots: { en: OZ_LIST, ru: OZ_RU_LIST },
       alts: {
         en: ["Hold the lava outpost", "Fight across frozen fronts", "Defend the wasteland", "Pick tactical wave buffs", "Campaign adventure map", "Upgrade your squad roster", "Supply shop and chests", "Claim stage rewards"],
-        ru: ["Оборона лавового аванпоста", "Бои на снежном фронте", "Защита пустоши", "Выбор тактических баффов", "Карта кампании", "Прокачка отряда героев", "Магазин припасов и сундуки", "Награды за победу"]
+        ru: ["Оборона лавового аванпоста", "Бои на снежном фронте", "Карточка и статы бойца", "Выбор тактических баффов", "Карта кампании", "Прокачка отряда героев", "Магазин припасов и сундуки", "Награды за победу"]
       },
       trailer: "/assets/outpost-zero/trailer.mp4"
     },
@@ -361,6 +368,16 @@
         ru: ["Сетка меха 7x5", "Автобои на арене", "Тактика и синергия", "Удар и защита", "Слияние и апгрейд", "7 самурайских мехов", "15 боёв в походе", "Прокачка до 12 ур."]
       },
       trailer: "/assets/modular-arena-2/trailer.mp4"
+    },
+    cf: {
+      shots: {
+        en: ["/assets/cozy-fantasy/01-s1_field.png", "/assets/cozy-fantasy/02-s_hub.png", "/assets/cozy-fantasy/03-s_greenhouse.png", "/assets/cozy-fantasy/04-s_pot.png", "/assets/cozy-fantasy/05-s_map.png", "/assets/cozy-fantasy/06-s_pets.png"],
+        ru: ["/assets/cozy-fantasy/ru/01-s1_field.png", "/assets/cozy-fantasy/ru/02-s_hub.png", "/assets/cozy-fantasy/ru/03-s_greenhouse.png", "/assets/cozy-fantasy/ru/04-s_pot.png", "/assets/cozy-fantasy/ru/05-s_map.png", "/assets/cozy-fantasy/ru/06-s_pets.png"]
+      },
+      alts: {
+        en: ["Merge flowers and clear the mist", "Restore your sanctuary hub", "Grow blooming plants in the Greenhouse", "No timers, no rush", "8 cozy islands to discover", "Cute dragons, foxes and griffins"],
+        ru: ["Сливайте цветы и снимайте туман", "Обустраивайте свой заповедник", "Коллекция растений в Оранжерее", "Спокойная игра без таймеров", "8 разных волшебных островов", "Милые драконы, лисы и грифоны"]
+      }
     }
   };
   const showcases = [];

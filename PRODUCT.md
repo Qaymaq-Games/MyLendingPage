@@ -21,13 +21,14 @@ A small Uzbek indie studio whose identity is a one-eyed ninja cat in a sumi-e in
 
 ## Operating Context
 
-- Static site (HTML/CSS/JS, no bundler) deployed on Vercel from the `develop` branch of `MyLendingPage-v2` (live commit `f9c51f8` checked on 2026-12-02).
+- Static site (HTML/CSS/JS, no bundler) deployed on Vercel from the `develop` branch of `MyLendingPage-v2`.
 - Static Russian mirror `ru/index.html` is generated from `index.html` and the `T` dictionary in `js/site.js` via `node tools/build-ru.mjs`.
 - Routing configured in `vercel.json` (`cleanUrls: true`, `trailingSlash: false`):
   - `/` (EN) and `/ru` (RU mirror)
-  - `/knight-hamster` (+ 308/permanent redirect `/knight-and-hamster` -> `/knight-hamster`) and `/knight-hamster/privacy-policy`
-  - `/outpost-zero` and `/outpost-zero/privacy-policy`
+  - `/knight-hamster` (+ 308/permanent redirect `/knight-and-hamster` -> `/knight-hamster`), `/knight-hamster/play`, and `/knight-hamster/privacy-policy`
+  - `/outpost-zero`, `/outpost-zero/play`, and `/outpost-zero/privacy-policy`
   - `/modular-arena-2` and `/modular-arena-2/privacy-policy`
+  - `/cozy-fantasy` and `/cozy-fantasy/privacy-policy`
   - `/privacy` & `/privacy-policy` -> `/privacy-policy.html` (synced with `/knight-hamster/privacy-policy`)
   - `/terms` & `/terms-of-service` -> `/terms-of-service.html`
   - `/app-ads.txt`, `/sitemap.xml`, `/robots.txt`, `/404.html`, `/site.webmanifest`.
@@ -35,10 +36,11 @@ A small Uzbek indie studio whose identity is a one-eyed ninja cat in a sumi-e in
 ## Capabilities and Constraints
 
 - Languages: English and Russian, switchable (`EN | RU` toggle + dedicated `/ru` SEO page; inner pages toggle `[data-lang]` CSS visibility via `/js/page.js`).
-- Games to show (three flagship Android titles):
-  - **The Knight and the Hamster** (`com.knighthamster.game`): action roguelite deckbuilder, Android, **released on Google Play** (`1.9.14`, `v2.0` in dev), offline single-player; own sumi-e page at `/knight-hamster` with inline trailer, 8-screen gallery, and privacy policy at `/knight-hamster/privacy-policy`.
-  - **Outpost Zero** (`com.qaymaqgames.outpostzero`): tactical squad survival / merge battler on a 5x7 grid, Android, offline single-player; own sumi-e page at `/outpost-zero` and privacy policy at `/outpost-zero/privacy-policy`. **Note:** `0.1.0` went live on Google Play on 2026-12-01 (`0.2.3` with Billing/Firebase/PGS in prep); site status and store link still need updating from "Coming soon".
-  - **Modular Arena 2** (`com.qaymaqgames.modulararena2`): tactical cyberpunk-samurai mech auto-battler on a 7x5 grid, Android, 7 languages, 13+; own sumi-e page at `/modular-arena-2` with trailer and 8-screen gallery, and sumi-e bilingual privacy policy at `/modular-arena-2/privacy-policy`. **Note:** `1.0` (`v11`) went live on Google Play on 2026-11-28; site status and store link still need updating from "Coming soon".
+- Games to show (four flagship Android titles):
+  - **The Knight and the Hamster** (`com.knighthamster.game`): action roguelite deckbuilder, Android, **released on Google Play** (`1.12.0` live/dev), offline single-player; own sumi-e page at `/knight-hamster`, HTML5 playable at `/knight-hamster/play`, and privacy policy at `/knight-hamster/privacy-policy`.
+  - **Outpost Zero** (`com.qaymaqgames.outpostzero`): tactical squad survival / merge battler on a 5x7 grid, Android, **released on Google Play** (`0.2.7`), offline single-player; own sumi-e page at `/outpost-zero`, HTML5 playable at `/outpost-zero/play`, trailer, and privacy policy at `/outpost-zero/privacy-policy`.
+  - **Modular Arena 2** (`com.qaymaqgames.modulararena2`): tactical cyberpunk-samurai mech auto-battler on a 7x5 grid, Android, **released on Google Play** (`1.0`), 7 languages, 13+; own sumi-e page at `/modular-arena-2` with trailer and 8-screen gallery, and sumi-e bilingual privacy policy at `/modular-arena-2/privacy-policy`.
+  - **Cozy Fantasy: Merge Garden** (`com.qaymaqgames.cozyfantasy`): relaxing watercolor merge-3/5 puzzle across 8 islands, Android, 9 languages, 18+, **coming soon to Google Play**; own sumi-e page at `/cozy-fantasy` and privacy policy at `/cozy-fantasy/privacy-policy`.
 - An interactive sumi-e leaf-slashing mini-game featuring the cat mascot (`#play`) replaces the legacy Pac-Man game.
 - Contacts: `contact@qaymaqgames.com` (business, partnerships, publishing), `support@qaymaqgames.com` (player support and data requests). The phone number is not published on the site (owner request, 2026-10-17).
 - Undecided: social links, team/hiring content, store links beyond Google Play, playable HTML5 demos (`/play`).
@@ -65,13 +67,10 @@ A small Uzbek indie studio whose identity is a one-eyed ninja cat in a sumi-e in
 3. Contact is always one step away and readable as plain text.
 4. Keep EN/RU copy, SEO metadata, legal disclosures, and product pages aligned across every deploy.
 
-## Pending Website Sync & Cleanup Plan (from 2026-12-02 Audit)
+## Typography & Status (2026-12-17)
 
-1. Update **Modular Arena 2** and **Outpost Zero** across `index.html`, `ru/index.html`, `js/site.js`, `/modular-arena-2/index.html`, and `/outpost-zero/index.html` from "Coming soon" to "Out now" with Google Play links (`com.qaymaqgames.modulararena2` and `com.qaymaqgames.outpostzero`).
-2. Remove leftover sealed-project / Doom's Day copy: `<meta name="description">` in `index.html`, `"Three games. One under seal."` / `"The leaf game below holds the key"` in `index.html` + `js/site.js`, and dead `#secret` / `#dd-title` handlers in `js/site.js`.
-3. Fix the language-toggle image/alt sync race in `js/site.js` (`showShots`) so switching `RU <-> EN` never leaves stale Russian screenshot alts or frames.
-4. Prepare Outpost Zero `0.2.3` updates: add trailer to `/assets/outpost-zero/`, update `outpost-zero/index.html` language list to 7 languages, and expand `outpost-zero/privacy-policy.html` for Firebase Analytics, Google Play Billing, Play Games Services, and US States UMP prior to `0.2.3` rollout.
-5. Refresh `lastmod` dates in `sitemap.xml` and consider migrating `terms/index.html` & `terms-of-service.html` to the sumi-e design.
+1. Display headings, wordmark, and buttons use `Reggae One` (`400`, natural case), paired with `Zen Old Mincho` for body copy and `Yuji Boku` for Japanese seal characters.
+2. Homepage showcase `#stack` lists all 4 games (`kh`, `oz`, `ma`, `cf`), with dynamic RU/EN shot swapping and bilingual inner pages (`vercel.json` + `sitemap.xml` synchronized).
 
 ## Accessibility & Inclusion
 
